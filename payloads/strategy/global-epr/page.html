@@ -57,7 +57,7 @@ html, body { overflow-x:clip; }
 .evc .dark { display:flex; flex-direction:column; gap:18px; padding:clamp(24px,3.4vw,40px); border-radius:var(--r); background:var(--slate); color:#fff; }
 .evc .dark.teal { background:var(--teal); }
 .evc .dark :is(h2,h3,b,strong) { color:#fff; }
-.evc .dark p { color:#e8eff2; }
+.evc .dark p, .evc .dark li { color:#e8eff2; }
 .evc .dark .k { font-size:13px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--yellow); }
 .evc .dark em { font-style:normal; color:var(--yellow); }
 .evc .dark .big { font-size:clamp(22px,2.4vw,30px); line-height:1.3; font-weight:700; color:#fff; letter-spacing:-.01em; }
@@ -109,6 +109,8 @@ html, body { overflow-x:clip; }
 /* Callout (e.g. "not listed?") */
 .evc .callout { display:grid; gap:16px; padding:clamp(24px,3vw,36px); border-radius:var(--r); background:var(--yellow-2); border-left:6px solid var(--yellow); }
 @media (min-width:1024px) { .evc .callout { grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:32px; } }
+/* heading beside a paragraph (no button): two balanced columns, so the paragraph cannot squeeze the heading */
+@media (min-width:1024px) { .evc .callout:has(> p:last-child:not(.big)) { grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); } }
 .evc .callout p.big { font-size:clamp(20px,2.2vw,26px); line-height:1.3; font-weight:700; color:var(--ink); }
 
 /* Tabs-free market list */
@@ -153,6 +155,41 @@ html, body { overflow-x:clip; }
 @media (prefers-reduced-motion:reduce) { .evc *, .evc *::before, .evc *::after { transition:none !important; } .evc a.card:hover { transform:none; } }
 #evx-contact { scroll-margin-top:96px; }
 
+/* Photo placeholder (concept only: a task to source the image goes in the planner). Swap for .ph.photo + <img> once supplied. */
+.evc .ph { display:grid; place-content:center; justify-items:center; gap:8px; min-height:240px; padding:24px; border-radius:var(--r); border:2px dashed var(--mist); background:repeating-linear-gradient(135deg,#fff 0 14px,#f3f7f8 14px 28px); text-align:center; }
+.evc .ph .icon { width:36px; height:36px; color:var(--teal); }
+.evc .ph b { font-size:16px; color:var(--ink); }
+.evc .ph span { font-size:14px; line-height:1.45; color:var(--muted); max-width:40ch; }
+.evc .ph.wide { aspect-ratio:21/8; }
+.evc .ph.tall { min-height:360px; height:100%; }
+@media (max-width:640px) { .evc .ph.wide { aspect-ratio:auto; } }
+.evc .ph.photo { display:block; position:relative; padding:0; border:0; overflow:hidden; background:var(--slate); }
+.evc .ph.photo img { position:absolute; inset:0; display:block; width:100%; height:100%; object-fit:cover; }
+
+/* Question-and-answer checker: radio buttons, result panels switched with :has(). No JavaScript.
+   Each page adds its own rules for which result shows. */
+.evc .chk { display:grid; gap:24px; padding:clamp(24px,3.4vw,40px); border-radius:var(--r); background:var(--grey); }
+@media (min-width:1024px) { .evc .chk { grid-template-columns:minmax(0,7fr) minmax(0,5fr); gap:40px; align-items:start; } }
+.evc .chk fieldset { margin:0; padding:0; border:0; min-width:0; display:grid; gap:12px; }
+.evc .chk fieldset + fieldset { margin-top:24px; }
+.evc .chk legend { padding:0; margin:0 0 12px; font-size:18px; font-weight:700; line-height:1.35; color:var(--ink); }
+.evc .chk legend span { display:block; margin-top:4px; font-size:15px; font-weight:400; color:var(--muted); }
+.evc .chk .opts { display:flex; flex-wrap:wrap; gap:10px; }
+.evc .chk label { position:relative; display:inline-flex; align-items:center; gap:10px; padding:12px 18px; border-radius:99px; background:#fff; border:2px solid var(--line); font-weight:700; font-size:15.5px; color:var(--ink); cursor:pointer; }
+.evc .chk label:hover { border-color:var(--slate-3); }
+.evc .chk input { position:absolute; opacity:0; width:1px; height:1px; margin:0; }
+.evc .chk label::before { content:""; flex:none; width:18px; height:18px; border-radius:50%; border:2px solid var(--slate-3); background:#fff; }
+.evc .chk label:has(input:checked) { border-color:var(--slate); background:var(--slate); color:#fff; }
+.evc .chk label:has(input:checked)::before { border-color:var(--yellow); background:var(--yellow); box-shadow:inset 0 0 0 3px var(--slate); }
+.evc .chk label:has(input:focus-visible) { outline:3px solid var(--yellow); outline-offset:3px; box-shadow:0 0 0 6px var(--ink); }
+.evc .chk .res { display:grid; gap:14px; padding:clamp(22px,3vw,32px); border-radius:var(--r); background:var(--slate); color:#fff; }
+.evc .chk .res > div { display:none; gap:14px; }
+.evc .chk .res > .r0 { display:grid; }
+.evc .chk .res .k { font-size:13px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--yellow); }
+.evc .chk .res b.big { font-size:clamp(21px,2.2vw,26px); line-height:1.3; color:#fff; }
+.evc .chk .res p { color:#e8eff2; font-size:15.5px; }
+.evc .chk .res .btn { justify-self:start; }
+
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="c-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
@@ -161,6 +198,7 @@ html, body { overflow-x:clip; }
   <symbol id="c-data" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></symbol>
   <symbol id="c-hand" viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></symbol>
   <symbol id="c-tax" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></symbol>
+  <symbol id="c-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h2M16 15v3"/></symbol>
 </svg>
 <style>
 .evc .regs { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr)); }
@@ -172,18 +210,28 @@ html, body { overflow-x:clip; }
 .evc .reg .arrow { margin-top:auto; color:var(--yellow); }
 .evc .reg::after { content:""; position:absolute; right:-40px; bottom:-40px; width:140px; height:140px; border-radius:50%; border:18px solid rgba(255,255,255,.06); }
 .evc .reg.r2 { background:var(--teal); } .evc .reg.r3 { background:var(--slate-2); } .evc .reg.r4 { background:#244a55; }
+/* Same service as UK EPR, repeated per stream and country */
+.evc .scale { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr)); }
+.evc .scale li { display:grid; gap:6px; align-content:start; padding:20px 22px; border-radius:var(--r); background:var(--grey); }
+.evc .scale li b { font-size:clamp(26px,3vw,34px); line-height:1.05; color:var(--ink); letter-spacing:-.01em; }
+.evc .scale li span { font-size:15px; color:var(--muted); }
+.evc .scale li.x { background:var(--slate); } .evc .scale li.x b { color:var(--yellow); } .evc .scale li.x span { color:#e8eff2; }
+.evc .chk legend span { display:block; margin-top:4px; font-size:14px; font-weight:400; color:var(--muted); }
+/* Country-by-country detail: native <details>, all text in the page */
+.evc .countries { display:grid; gap:10px; }
+.evc .countries summary h3 { font-size:19px; }
+.evc .countries summary .tag { margin-left:auto; margin-right:8px; font-size:13px; font-weight:600; color:var(--muted); }
+.evc .countries details > div { max-width:860px; gap:14px; }
+.evc .countries h4 { margin:6px 0 0; font-size:15px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--teal); }
+/* Matrix */
 .evc .matrix { display:grid; gap:clamp(20px,3vw,40px); }
-@media (min-width:1024px) { .evc .matrix { grid-template-columns:minmax(0,5fr) minmax(0,7fr); align-items:start; } }
-.evc .mock { display:grid; gap:0; border-radius:12px; overflow:hidden; border:1px solid var(--line); background:#fff; font-size:14px; }
-.evc .mock div { display:grid; grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr)); }
-.evc .mock span { padding:10px 12px; border-bottom:1px solid var(--line); }
-.evc .mock div:first-child span { background:var(--slate); color:#fff; font-weight:700; font-size:12.5px; letter-spacing:.04em; }
-.evc .mock div:last-child span { border-bottom:0; }
-.evc .mock i { display:inline-block; width:12px; height:12px; border-radius:50%; vertical-align:-1px; }
-.evc .mock .y { background:var(--teal); } .evc .mock .p { background:var(--yellow); } .evc .mock .n { background:var(--line); }
-.evc .legend { display:flex; flex-wrap:wrap; gap:6px 16px; font-size:13px; color:var(--muted); }
-.evc .legend i { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; }
-@media (max-width:560px) { .evc .mock { font-size:12.5px; } .evc .mock span { padding:8px 6px; overflow-wrap:anywhere; } .evc .mock div:first-child span { font-size:10.5px; letter-spacing:0; } }
+@media (min-width:1024px) { .evc .matrix { grid-template-columns:minmax(0,7fr) minmax(0,5fr); align-items:start; } }
+/* Services */
+.evc .svc { display:grid; gap:clamp(20px,3vw,32px); }
+@media (min-width:1024px) { .evc .svc { grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:start; } }
+.evc .svc .card { gap:14px; }
+.evc .vol { display:grid; gap:10px; }
+.evc .ppt-tools { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr)); }
 </style>
 <div class="evc" id="c-global">
 
@@ -191,20 +239,152 @@ html, body { overflow-x:clip; }
   <div class="two">
     <div class="stack">
       <p class="eyebrow" style="margin:0">One team, every market</p>
-      <h2 id="c-gl-why-h">Different rules in every country. One team to run them.</h2>
-      <p class="lead">Many different international compliance programmes exist, each placing different obligations on producers, and making sure you comply in every country where you operate is one of the biggest challenges multi-market businesses face.</p>
-      <p>Our compliance consultants work with your team to assess your obligations by country quickly, then take registration and reporting off your hands.</p>
+      <h2 id="c-gl-why-h">Ecoveritas makes the complex, simple</h2>
+      <p class="lead">Today, many different international compliance programmes exist, each placing different obligations on producers. One of the major challenges companies face is making sure they comply in every country where they operate.</p>
+      <p>At Ecoveritas, our compliance consultants work with your team to quickly assess your obligations by country and provide an efficient, cost-effective, outsourced solution to your registration and reporting needs. From managing scheme registrations and memberships to paying your compliance scheme fees, Ecoveritas simplifies the entire administration process to make your life easy.</p>
     </div>
     <ul class="proof" aria-label="Ecoveritas in numbers">
       <li class="hl"><b>80+</b><span>Countries covered by our EPR regulation matrix</span></li>
       <li><b>25+ years</b><span>Running compliance for brands, retailers and manufacturers</span></li>
     </ul>
   </div>
-  <ol class="steps" aria-label="How we run multi-market compliance">
-    <li><h3>Assess, country by country</h3><p>We establish where you have liability, and for which products and materials.</p></li>
-    <li><h3>Register and report</h3><p>Scheme registrations, memberships and submissions, on each country's calendar.</p></li>
-    <li><h3>Pay the right fees</h3><p>We manage your compliance scheme fees, so administration stops being your problem.</p></li>
+</section>
+
+<section class="sec" id="c-gl-whole" aria-labelledby="c-gl-whole-h">
+  <div class="head split">
+    <div><p class="eyebrow">End-to-end global EPR</p><h2 id="c-gl-whole-h">We take on the whole obligation, in every country you sell into.</h2></div>
+    <p class="lead">It’s the same service we run for UK EPR, repeated for every waste stream in every market. In the UK, packaging EPR is one set of rules, one register and one reporting calendar. Sell packaging, electricals and batteries into ten countries, and that becomes up to thirty separate obligations, each with its own authority, scheme, data format and deadlines. We run all of them.</p>
+  </div>
+  <ul class="scale" aria-label="Why global EPR multiplies">
+    <li><b>Many streams</b><span>Packaging, electricals (WEEE), batteries and, next, textiles: each regulated on its own.</span></li>
+    <li><b>Many countries</b><span>Every market has its own law, authority and thresholds, and some add regional rules.</span></li>
+    <li><b>Many steps</b><span>Each obligation needs registering, a scheme, data, reports and fees, on its own calendar.</span></li>
+    <li class="x"><b>One team</b><span>Ecoveritas runs every step, for every stream, in every country.</span></li>
+  </ul>
+  <ol class="steps" aria-label="What we do for each obligation">
+    <li><h3>Map where you sell</h3><p>We establish every market you place products on, and what you place there.</p></li>
+    <li><h3>Identify each obligation</h3><p>Country by country and stream by stream, we confirm where you have liability and what each law asks of you.</p></li>
+    <li><h3>Register everywhere</h3><p>Registration with the respective overseeing authority in each country, and an authorised representative where one is required.</p></li>
+    <li><h3>Choose the best scheme</h3><p>For each stream in each country, we identify the compliance scheme that suits you best and manage your membership.</p></li>
+    <li><h3>Collect, calculate and submit</h3><p>Your data turned into accurate calculations, submitted annually, quarterly or monthly to each scheme as required.</p></li>
+    <li><h3>Pay fees and keep up with change</h3><p>We pay your compliance scheme fees and track every rule change, so nothing is missed.</p></li>
   </ol>
+  <div class="head"><h3 style="font-size:24px">See how quickly it adds up</h3><p>Tick where you sell and what you sell there. Every lit square is a separate obligation we take off your hands.</p></div>
+<style>
+/* Obligation counter (generated by tools/strategy/gen-global-counter.py). Checkboxes + :has + CSS counters. */
+.evc .gx { counter-reset:gx-ob gx-st; }
+.evc .gx .grid-wrap { overflow-x:auto; }
+.evc .gx table { width:100%; border-collapse:separate; border-spacing:3px; font-size:13px; }
+.evc.evc .gx table, .evc.evc .gx :is(thead,tbody,tr,th,td) { border:0; outline:0; box-shadow:none; }
+.evc .gx table { table-layout:fixed; margin:0; }
+.evc .gx .sh { display:none; }
+@media (max-width:560px) { .evc .gx .lg { display:none; } .evc .gx .sh { display:inline; } }
+.evc .gx :is(th,td) { border:0; }
+.evc .gx :is(thead,tbody,tr,th) { background:transparent; }
+.evc .gx th { font-weight:700; color:#e8eff2; background:transparent; text-align:left; padding:2px 4px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.evc .gx thead th:first-child, .evc .gx tbody th { width:24%; }
+@media (max-width:560px) { .evc .gx table { font-size:11px; } .evc .gx thead th { font-size:10px; letter-spacing:0; padding:2px 1px; } .evc .gx td { min-width:0; } }
+.evc .gx thead th { font-size:11.5px; letter-spacing:.02em; text-align:center; }
+.evc .gx td { height:22px; min-width:28px; border-radius:5px; background:var(--slate-2); transition:background .2s ease; }
+.evc .gx tbody tr { display:none; }
+.evc .gx .count { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 12px; }
+.evc .gx .count b { font-size:clamp(44px,5vw,60px); line-height:1; font-weight:700; color:var(--yellow); letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+.evc .gx .count span { color:#e8eff2; font-size:16px; }
+.evc .gx .n-ob::before { content:counter(gx-ob); }
+.evc .gx .n-st::before { content:counter(gx-st); }
+.evc .gx .uk-note { padding:12px 14px; border-radius:10px; background:var(--slate-2); font-size:14.5px; }
+.evc .gx:has(#c-gx-uk:checked) tr.r-uk { display:table-row; }
+.evc .gx:has(#c-gx-ie:checked) tr.r-ie { display:table-row; }
+.evc .gx:has(#c-gx-fr:checked) tr.r-fr { display:table-row; }
+.evc .gx:has(#c-gx-de:checked) tr.r-de { display:table-row; }
+.evc .gx:has(#c-gx-nl:checked) tr.r-nl { display:table-row; }
+.evc .gx:has(#c-gx-it:checked) tr.r-it { display:table-row; }
+.evc .gx:has(#c-gx-es:checked) tr.r-es { display:table-row; }
+.evc .gx:has(#c-gx-pl:checked) tr.r-pl { display:table-row; }
+.evc .gx:has(#c-gx-ca:checked) tr.r-ca { display:table-row; }
+.evc .gx:has(#c-gx-au:checked) tr.r-au { display:table-row; }
+.evc .gx:has(#c-gx-uk:checked):has(#c-gx-pk:checked) td.uk-pk { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-uk:checked):has(#c-gx-ee:checked) td.uk-ee { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-uk:checked):has(#c-gx-bt:checked) td.uk-bt { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-uk:checked):has(#c-gx-tx:checked) td.uk-tx { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-ie:checked):has(#c-gx-pk:checked) td.ie-pk { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-ie:checked):has(#c-gx-ee:checked) td.ie-ee { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-ie:checked):has(#c-gx-bt:checked) td.ie-bt { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-ie:checked):has(#c-gx-tx:checked) td.ie-tx { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-fr:checked):has(#c-gx-pk:checked) td.fr-pk { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-fr:checked):has(#c-gx-ee:checked) td.fr-ee { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-fr:checked):has(#c-gx-bt:checked) td.fr-bt { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-fr:checked):has(#c-gx-tx:checked) td.fr-tx { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-de:checked):has(#c-gx-pk:checked) td.de-pk { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-de:checked):has(#c-gx-ee:checked) td.de-ee { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-de:checked):has(#c-gx-bt:checked) td.de-bt { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-de:checked):has(#c-gx-tx:checked) td.de-tx { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-nl:checked):has(#c-gx-pk:checked) td.nl-pk { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-nl:checked):has(#c-gx-ee:checked) td.nl-ee { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-nl:checked):has(#c-gx-bt:checked) td.nl-bt { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-nl:checked):has(#c-gx-tx:checked) td.nl-tx { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-it:checked):has(#c-gx-pk:checked) td.it-pk { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-it:checked):has(#c-gx-ee:checked) td.it-ee { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-it:checked):has(#c-gx-bt:checked) td.it-bt { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-it:checked):has(#c-gx-tx:checked) td.it-tx { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-es:checked):has(#c-gx-pk:checked) td.es-pk { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-es:checked):has(#c-gx-ee:checked) td.es-ee { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-es:checked):has(#c-gx-bt:checked) td.es-bt { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-es:checked):has(#c-gx-tx:checked) td.es-tx { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-pl:checked):has(#c-gx-pk:checked) td.pl-pk { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-pl:checked):has(#c-gx-ee:checked) td.pl-ee { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-pl:checked):has(#c-gx-bt:checked) td.pl-bt { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-pl:checked):has(#c-gx-tx:checked) td.pl-tx { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-ca:checked):has(#c-gx-pk:checked) td.ca-pk { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-ca:checked):has(#c-gx-ee:checked) td.ca-ee { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-ca:checked):has(#c-gx-bt:checked) td.ca-bt { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-ca:checked):has(#c-gx-tx:checked) td.ca-tx { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-au:checked):has(#c-gx-pk:checked) td.au-pk { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-au:checked):has(#c-gx-ee:checked) td.au-ee { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-au:checked):has(#c-gx-bt:checked) td.au-bt { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:has(#c-gx-au:checked):has(#c-gx-tx:checked) td.au-tx { background:var(--yellow); counter-increment:gx-ob 1 gx-st 6; }
+.evc .gx:not(:has(.gx-c input:checked)) .grid-wrap, .evc .gx:not(:has(.gx-s input:checked)) .grid-wrap { display:none; }
+.evc .gx .empty { display:none; }
+.evc .gx:not(:has(.gx-c input:checked)) .count, .evc .gx:not(:has(.gx-s input:checked)) .count { display:none; }
+.evc .gx:not(:has(.gx-c input:checked)) .empty, .evc .gx:not(:has(.gx-s input:checked)) .empty { display:block; }
+</style>
+<div class="chk gx">
+  <div>
+    <fieldset class="gx-c">
+      <legend>Where do you sell?<span>Tick every country you place products on the market in.</span></legend>
+      <div class="opts"><label><input type="checkbox" id="c-gx-uk" checked>UK</label><label><input type="checkbox" id="c-gx-ie">Ireland</label><label><input type="checkbox" id="c-gx-fr" checked>France</label><label><input type="checkbox" id="c-gx-de" checked>Germany</label><label><input type="checkbox" id="c-gx-nl">Netherlands</label><label><input type="checkbox" id="c-gx-it">Italy</label><label><input type="checkbox" id="c-gx-es">Spain</label><label><input type="checkbox" id="c-gx-pl">Poland</label><label><input type="checkbox" id="c-gx-ca">Canada</label><label><input type="checkbox" id="c-gx-au">Australia</label></div>
+    </fieldset>
+    <fieldset class="gx-s">
+      <legend>What do you sell there?<span>Each waste stream is regulated separately.</span></legend>
+      <div class="opts"><label><input type="checkbox" id="c-gx-pk" checked>Packaging</label><label><input type="checkbox" id="c-gx-ee" checked>Electricals (WEEE)</label><label><input type="checkbox" id="c-gx-bt">Batteries</label><label><input type="checkbox" id="c-gx-tx">Textiles</label></div>
+    </fieldset>
+  </div>
+  <div class="res" aria-live="polite">
+    <div class="r0">
+      <span class="k">What you’re dealing with</span>
+      <div class="grid-wrap"><table aria-hidden="true"><thead><tr><th></th><th><span class="lg">Packaging</span><span class="sh">Pack</span></th><th><span class="lg">WEEE</span><span class="sh">WEEE</span></th><th><span class="lg">Batteries</span><span class="sh">Batt</span></th><th><span class="lg">Textiles</span><span class="sh">Text</span></th></tr></thead><tbody>
+        <tr class="r-uk"><th>UK</th><td class="uk-pk"></td><td class="uk-ee"></td><td class="uk-bt"></td><td class="uk-tx"></td></tr>
+        <tr class="r-ie"><th>Ireland</th><td class="ie-pk"></td><td class="ie-ee"></td><td class="ie-bt"></td><td class="ie-tx"></td></tr>
+        <tr class="r-fr"><th>France</th><td class="fr-pk"></td><td class="fr-ee"></td><td class="fr-bt"></td><td class="fr-tx"></td></tr>
+        <tr class="r-de"><th>Germany</th><td class="de-pk"></td><td class="de-ee"></td><td class="de-bt"></td><td class="de-tx"></td></tr>
+        <tr class="r-nl"><th>Netherlands</th><td class="nl-pk"></td><td class="nl-ee"></td><td class="nl-bt"></td><td class="nl-tx"></td></tr>
+        <tr class="r-it"><th>Italy</th><td class="it-pk"></td><td class="it-ee"></td><td class="it-bt"></td><td class="it-tx"></td></tr>
+        <tr class="r-es"><th>Spain</th><td class="es-pk"></td><td class="es-ee"></td><td class="es-bt"></td><td class="es-tx"></td></tr>
+        <tr class="r-pl"><th>Poland</th><td class="pl-pk"></td><td class="pl-ee"></td><td class="pl-bt"></td><td class="pl-tx"></td></tr>
+        <tr class="r-ca"><th>Canada</th><td class="ca-pk"></td><td class="ca-ee"></td><td class="ca-bt"></td><td class="ca-tx"></td></tr>
+        <tr class="r-au"><th>Australia</th><td class="au-pk"></td><td class="au-ee"></td><td class="au-bt"></td><td class="au-tx"></td></tr>
+      </tbody></table></div>
+      <p class="empty">Tick at least one country and one waste stream to see what it adds up to.</p>
+      <p class="count"><b class="n-ob"></b><span>separate obligations to check, each with its own rules, register and scheme</span></p>
+      <p class="count"><b class="n-st"></b><span>steps to run, at 6 per obligation: from checking what applies to paying the fees</span></p>
+      <p class="uk-note">In the UK, packaging EPR is one of these squares. We run every one of them for you.</p>
+      <p style="font-size:13.5px">Illustrative: not every stream has a scheme in every country yet, and some countries add regional rules. Your tailored matrix shows exactly what applies.</p>
+      <a class="btn" href="#evx-contact" data-enquiry="We'd like a tailored EPR regulation matrix. We sell into these countries: ">Get your tailored matrix <span aria-hidden="true">&#8594;</span></a>
+    </div>
+  </div>
+</div>
+
+  <p class="callout"><span><b>Selling into the EU?</b> The Packaging and Packaging Waste Regulation (PPWR) adds a new layer on top of each country’s EPR rules, from recyclability and labelling to supplier documentation. <a class="x" href="https://www.ecoveritas.com/services/ppwr-compliance-service">See our PPWR compliance service</a></span></p>
 </section>
 
 <section class="sec" aria-labelledby="c-gl-regions-h">
@@ -220,12 +400,108 @@ html, body { overflow-x:clip; }
   </div>
 </section>
 
+<section class="sec" id="c-gl-countries" aria-labelledby="c-gl-countries-h">
+  <div class="head split">
+    <h2 id="c-gl-countries-h">Compliance services for EPR programmes around the world</h2>
+    <p class="lead">How EPR works in some of the markets we support. Open a country to see who is obligated for packaging, electricals and batteries.</p>
+  </div>
+  <div class="countries">
+    <details>
+      <summary><h3>Australia</h3><span class="tag">Packaging · EEE · Batteries</span></summary>
+      <div>
+        <h4>Packaging</h4>
+        <p>Systems for packaging waste have very similar provisions in Australia to those in Europe, as Australian states and territories have principal responsibility for the environment, and several states have adopted product stewardship policies for packaging waste.</p>
+        <p>The National Environment Protection (Used Packaging Materials) Measure (NEPM) 2011 outlines the base for EPR regulation. NEPM obligates companies who sell or produce packaged goods to devise ways to design more recyclable, compostable or reusable packaging. Under NEPM, there is a national regulatory framework known as the Australian Packaging Covenant that describes how governments and businesses in Australia share responsibility for managing the environmental impacts of packaging.</p>
+        <p>The NEPM is set to be reformed by the anticipated Recycling and Waste Reduction Act, which places new mandatory requirements on packaging. Until it takes effect, companies should continue to operate under the current regulatory framework.</p>
+        <p>Companies may be obligated under different regulations in different states, as states within Australia subscribe to EPR regulations implemented at national and regional level. Individual states have varying regulations, including long-term recovery strategies, reduction and recyclability targets, bans on plastic and e-waste in landfill, and regional deposit return schemes unique to each state.</p>
+        <h4>Electricals and batteries</h4>
+        <p>The base for all EEE regulations in Australia is the National Television and Computer Recycling Scheme (NTCRS). If your company imports or manufactures more than 15,001 computer parts or accessories or 5,001 televisions in Australia, it has a legal responsibility to organise the collection and recycling of these products. Any company that places EEE and batteries on the market will be obligated and must comply with registration and data reporting requirements.</p>
+      </div>
+    </details>
+    <details>
+      <summary><h3>Austria</h3><span class="tag">Packaging · DRS · EEE · Batteries</span></summary>
+      <div>
+        <h4>Packaging</h4>
+        <p>Producers and importers of service packaging, packers (presumed brand owners) and importers may be legally obligated under producer responsibility laws. Your company may join a packaging compliance scheme in Austria if it supplies packaged products to consumers in Austria by distance selling.</p>
+        <p>The packaging concerned is either household packaging or commercial packaging, both of which require companies to join a compliance scheme.</p>
+        <p>Since 1 January 2025, Austria has run a deposit return scheme (DRS) for plastic beverage bottles and beverage cans between 0.1 and 3 litres. Products subject to the DRS must be marked with the relevant logo to ensure their proper return.</p>
+        <h4>Electricals (WEEE)</h4>
+        <p>If your company manufactures and sells EEE under its own brand, resells under its own brand EEE produced by other suppliers, or imports EEE into Austria to sell, it may be legally obligated under producer responsibility laws. Obligated parties must follow the guidelines and distinct data reporting and registration requirements. Distance sellers are required to appoint an Austrian-based authorised representative that is responsible for meeting their obligations under the Elektroaltgeräteverordnung (EAG-VO).</p>
+        <h4>Batteries</h4>
+        <p>Any company with residence in Austria dealing with batteries (irrespective of the selling technique used) may be obligated, including manufacturers and importers of batteries. Your company may be obligated under new regulations that prohibit batteries and accumulators placed on the market that exceed the thresholds for mercury, lead and cadmium. Producers of portable batteries must fulfil their take-back obligation by joining a compliance scheme.</p>
+      </div>
+    </details>
+    <details>
+      <summary><h3>Belgium</h3><span class="tag">Packaging · EEE · Batteries</span></summary>
+      <div>
+        <h4>Packaging</h4>
+        <p>Belgium has a unique EPR structure, with EPR systems set up between its three regions as well as at federal level: the Brussels-Capital Region, the Flanders Region and the Walloon Region. At federal level, companies that package more than 300kg of packaging waste annually are required to comply with Belgium’s EPR regulations. The obligation is on companies that package products, or have them packaged in Belgium, to market them in Belgium under their brand name or a neutral brand name; import packaged goods or have them imported to bring them onto the Belgian market; consume or unpack industrially packed products in Belgium; and produce or import service packaging (packaging used at the point of sale, such as disposable carrier bags, pizza boxes and wrapping paper).</p>
+        <p>In line with EU legislation and the Packaging and Packaging Waste Directive, Belgium may amend its packaging rules in ways that affect companies and brand owners, for example by introducing material bands, reducing excessive packaging and setting new requirements for recycled content.</p>
+        <p>A company not registered in Belgium (without a Belgian VAT number) has no obligation to comply with Belgian regulations unless it makes distance sales directly to consumers. A foreign company can voluntarily join the compliance scheme and report; however, the legal responsibility remains with the Belgian company, which must make sure the foreign company complies.</p>
+        <h4>Electricals and batteries</h4>
+        <p>If your company places EEE and batteries on the Belgian market (as manufacturer or importer), it will be obligated and must comply with the registration and data reporting requirements. Belgium’s EEE and battery regulations are aligned with EU Directives that dictate waste management activities, labelling and design, administrative requirements and take-back schemes.</p>
+      </div>
+    </details>
+    <details>
+      <summary><h3>Brazil</h3><span class="tag">Reverse logistics · Packaging · Plastics</span></summary>
+      <div>
+        <p>Brazil has a National Solid Waste Policy that regulates the management of various types of solid urban waste based on a system of Reverse Logistics (this encompasses extended producer responsibility and deposit return scheme principles). Reverse Logistics is implemented through a mixture of Sectoral Agreements, Terms of Commitment and State legislation. If your company produces, imports, distributes or sells any of the products listed in this policy, it may be obligated under producer responsibility laws when managing any post-consumer packaging waste generated from that product. This includes batteries, EEE products and their components.</p>
+        <p>Packaging in general (products wrapped in glass, metal and plastic packaging, and other products and packaging) is regulated differently in each State. For example, companies that trade within the State of Rio de Janeiro must comply with the producer responsibility laws in force there on packaging waste in general. Companies and brand owners will therefore be obligated differently depending on material and state regulations.</p>
+        <p>Along with regulating packaging, Brazil and its individual States have introduced measures that include prohibitions on plastics ranging from bags and straws to bottles. Other measures require plastic packaging placed on the market to be returnable and recyclable.</p>
+      </div>
+    </details>
+    <details>
+      <summary><h3>Bulgaria</h3><span class="tag">Packaging · EEE · Batteries</span></summary>
+      <div>
+        <h4>Packaging</h4>
+        <p>Bulgaria has multiple EPR packaging regulations, taxes and bans. Importers and producers of packaging and packaged products, service producers and sellers who add packaging to goods, and retailers may be obligated under producer responsibility laws. Obligated companies must take financial responsibility for the collection, recovery and treatment of their packaging. Businesses meet their obligations by joining a compliance scheme, registering with the relevant authorities, accurately and periodically declaring the packaging they place on the market, and paying the appropriate fees.</p>
+        <p>In early 2024 the Minister of the Environment announced plans to potentially introduce a deposit return scheme (DRS) for certain packaging waste (beverage packaging for bottled water, soft drinks, beer and cider from 0.1 to 3 litres). This has yet to move forward, but with the adoption of the Packaging and Packaging Waste Regulation there may be further updates on a DRS.</p>
+        <h4>Electricals and batteries</h4>
+        <p>If businesses place any electrical equipment, batteries or accumulators on the market in Bulgaria, they may be obligated under the relevant EU Directive that dictates waste management activities, labelling and design, administrative requirements and take-back schemes.</p>
+      </div>
+    </details>
+    <details>
+      <summary><h3>Canada</h3><span class="tag">Provincial packaging · EEE · Batteries</span></summary>
+      <div>
+        <h4>Packaging</h4>
+        <p>Canada has a complex regulatory framework, with extended producer responsibility regulations separated by province and territory. While there are federal-level regulations on materials, such as the Federal Plastics Registry, there are further EPR components that businesses will be obligated under. All the provinces have or intend to implement packaging EPR or packaging-related schemes, with a large majority involved in beverage deposit return schemes. It is each company’s responsibility to comply with each province’s specific legislation. Currently, the only provinces and territories without an EPR system in place for packaging are Prince Edward Island, Newfoundland and Labrador, Nunavut and the Northwest Territories.</p>
+        <h4>Electricals and batteries</h4>
+        <p>If your company manufactures, sells or imports EEE or batteries into a province in Canada, it may be legally obligated under producer responsibility legislation. Producer responsibilities for EEE and batteries differ by province; however, in the majority of provinces, producers placing batteries or EEE on the market must join an approved product stewardship plan. In every province, obligated parties must register with the relevant authority and comply with annual data reporting requirements.</p>
+      </div>
+    </details>
+    <details>
+      <summary><h3>Colombia</h3><span class="tag">Packaging · EEE · Plastics</span></summary>
+      <div>
+        <p>If your business places any of the following on the Colombian market, you will be legally obligated under producer responsibility legislation: plastic, glass, metal, paper or cardboard packaging, and electronic waste or batteries. Colombia has dedicated EPR waste collection schemes, with four schemes focused solely on EEE streams (including batteries, tyres, bulbs and computers). Packers, producers, importers and fillers that place or circulate products on the Colombian market must submit individual or collective waste management plans to the National Environmental Licensing Authority for approval.</p>
+        <p>The Ministry of Environment and Sustainable Development has a designated registry where producers must register. To fulfil their obligations, producers must organise and finance the collection and treatment of waste products through individual or collective management systems and meet collection and recovery targets, either through an agreement between producers or through a legal entity (for example, a Producer Responsibility Organisation). Producers assume these costs throughout the collection, storage, transport and final disposal cycle, and are responsible for designing and financing information campaigns to raise awareness of the schemes.</p>
+        <p>As well as regulating packaging, Colombia has various regulations prohibiting single-use plastics. Since July 2024, Colombia has enforced a law that prohibits certain single-use plastics and brings those not covered by the prohibition into its own EPR sector. Regulations on this will be developed by the appropriate authority.</p>
+      </div>
+    </details>
+  </div>
+  <div class="two top">
+    <div class="stack">
+      <h3>We have more information on 45+ countries, including:</h3>
+      <ul class="chips"><li>Canada</li><li>China</li><li>France</li><li>Germany</li><li>India</li><li>Spain</li><li>The United States of America</li><li>and many more</li></ul>
+    </div>
+    <div class="stack">
+      <p>If you would like us to send you our comprehensive country-by-country breakdown, request a copy today.</p>
+      <div class="btns"><a class="btn" href="#evx-contact" data-enquiry="Please send us your country-by-country EPR breakdown. We sell into: ">Request the country breakdown <span aria-hidden="true">&#8594;</span></a></div>
+    </div>
+  </div>
+</section>
+
 <section class="sec panel" id="c-gl-matrix" aria-labelledby="c-gl-matrix-h">
   <div class="matrix">
     <div class="stack">
       <p class="eyebrow" style="margin:0">EPR regulation matrix</p>
-      <h2 id="c-gl-matrix-h">See where you have liability, across 80+ countries.</h2>
-      <p>To help packaging manufacturers, brands and retailers understand their obligations, we've built a detailed global EPR regulation matrix. It covers 80+ countries and gives instant access to EPR legislation, recycling labelling, voluntary schemes and more that could affect your business.</p>
+      <h2 id="c-gl-matrix-h">See where you have liability, across 80+ countries</h2>
+      <p>To help packaging manufacturers, brands and retailers understand their obligations, we have designed a detailed global EPR regulation matrix. It covers 80+ countries and provides instant access to global EPR legislation, recycling labelling, voluntary schemes and much more that could affect your business.</p>
+      <p>With the matrix, businesses can quickly establish in which countries they have liability. Our service includes further support through webinar and newsletter updates.</p>
+      <p>The matrix is updated on a quarterly basis and new countries are continually added.</p>
+    </div>
+    <div class="dark">
+      <span class="k">Tailored to you</span>
+      <p class="big">Do you need a matrix tailored to your business?</p>
       <ul class="ticks">
         <li>Establish quickly which countries you have liability in</li>
         <li>Updated quarterly, with new countries added continually</li>
@@ -233,80 +509,83 @@ html, body { overflow-x:clip; }
       </ul>
       <div class="btns"><a class="btn" href="#evx-contact" data-enquiry="We'd like a tailored EPR regulation matrix. We sell into these countries: ">Request your tailored matrix <span aria-hidden="true">&#8594;</span></a></div>
     </div>
-    <div class="tool" aria-label="Planned tool: multi-market coverage check">
-      <span class="badge">Lead tool · to be built</span>
-      <h3>Select the countries you sell into</h3>
-      <div class="flow" aria-hidden="true"><span>Pick your countries</span><i>&#8594;</i><span>Instant summary of what applies</span><i>&#8594;</i><span class="end">Email for the full tailored matrix</span></div>
-      <div class="mock" aria-hidden="true">
-        <div><span>Country</span><span>Packaging</span><span>WEEE</span><span>Batteries</span></div>
-        <div><span>Germany</span><span><i class="y"></i></span><span><i class="y"></i></span><span><i class="y"></i></span></div>
-        <div><span>France</span><span><i class="y"></i></span><span><i class="y"></i></span><span><i class="y"></i></span></div>
-        <div><span>Canada (BC)</span><span><i class="y"></i></span><span><i class="p"></i></span><span><i class="p"></i></span></div>
-        <div><span>Australia</span><span><i class="y"></i></span><span><i class="p"></i></span><span><i class="n"></i></span></div>
+  </div>
+</section>
+
+<section class="sec" id="c-gl-services" aria-labelledby="c-gl-svc-h">
+  <div class="head split">
+    <h2 id="c-gl-svc-h">Ecoveritas offers a range of global EPR services</h2>
+    <p class="lead">Our team of compliance consultants can help your business save time and money, and improve your compliance programme.</p>
+  </div>
+  <div class="svc">
+    <article class="card">
+      <span class="ic" aria-hidden="true"><svg class="icon"><use href="#c-data"/></svg></span>
+      <h3>Global EPR research and data management</h3>
+      <p>Ecoveritas offers effective and efficient EPR reporting solutions that let brands, retailers and manufacturers build robust and reliable compliance management processes, minimising errors and administration costs while speeding up completion.</p>
+      <ul class="ticks" style="font-size:15px">
+        <li>Highly accurate, tailored calculations for packaging EPR</li>
+        <li>Secure data collection and submission services</li>
+        <li>Research on global legislation and advice for importers and exporters</li>
+        <li>Annual, quarterly and monthly data submissions (as required) to country-specific compliance schemes</li>
+        <li>Registration with the respective overseeing authorities</li>
+        <li>Full accessibility and visibility of your data</li>
+      </ul>
+      <p><b>Make managing compliance easy and efficient with Ecoveritas.</b></p>
+      <a class="arrow" href="https://www.ecoveritas.com/services/data-collection-calculation-reporting">Data Collection, Calculation &amp; Reporting</a>
+    </article>
+    <article class="card">
+      <span class="ic" aria-hidden="true"><svg class="icon"><use href="#c-hand"/></svg></span>
+      <h3>Voluntary commitment data reporting</h3>
+      <p>Many EPR schemes around the world are legally binding, with penalties for non-compliance. But a number of voluntary initiatives also exist where formal EPR regulations are emerging or not yet in place, for example in the USA, Australia and Singapore. Companies may also choose to align with voluntary programmes to boost their sustainability credentials.</p>
+      <ul class="ticks" style="font-size:15px">
+        <li>Advice and compliance calculations for a variety of submission forms</li>
+        <li>A range of data collection and submission services</li>
+        <li>Annual, quarterly and monthly data submissions (as required) to specific voluntary compliance schemes</li>
+        <li>Full accessibility and visibility of your data</li>
+      </ul>
+      <a class="arrow" href="#evx-contact" data-enquiry="We'd like help reporting to a voluntary scheme: ">Talk to us about voluntary schemes</a>
+    </article>
+  </div>
+  <div class="stack">
+    <h3>Ecoveritas can support you with any voluntary EPR scheme, including:</h3>
+    <div class="vol">
+      <details><summary>Greenpeace</summary><div><p>Ecoveritas uses component-level data to calculate your annual EIA submission and Greenpeace survey for supermarkets on plastic packaging. The analysis can include the number of units and tonnage of single-use plastic packaging placed on the market, the percentage of single-use plastic packaging that is widely recyclable, the average percentage of recycled content in own-brand packaging, and the sales and tonnage of single-use secondary and tertiary packaging.</p></div></details>
+      <details><summary>UK Plastic Pact</summary><div><p>Ecoveritas uses component-level data to prepare your annual UK Plastic Pact reporting on plastic packaging, from units and tonnage placed on the market to recyclability and recycled content.</p></div></details>
+      <details><summary>Australasian Recycling Label generation (ARL)</summary><div><p>Ecoveritas offers PREP (Packaging Recyclability Evaluation Portal) report services for members of the Australian Packaging Covenant Organisation (APCO). We provide guidance on completing them correctly, and generate the final PREP reports.</p></div></details>
+      <details><summary>Ellen MacArthur Foundation</summary><div><p>Ecoveritas offers packaging footprint data collection and services to help prepare the Ellen MacArthur Foundation’s ‘The New Plastics Economy Global Commitment’ annual submission. This includes collecting and preparing data for the quantitative sections, data review and quality checks, and coordination with the retailer where required.</p></div></details>
+    </div>
+    <p><b>Should you wish to sign up to a voluntary EPR scheme, wherever in the world you operate, Ecoveritas can help.</b></p>
+  </div>
+</section>
+
+<section class="sec" id="c-gl-ppt" aria-labelledby="c-gl-ppt-h">
+  <div class="two top">
+    <div class="stack">
+      <p class="eyebrow" style="margin:0">UK</p>
+      <h2 id="c-gl-ppt-h">Plastic Packaging Tax data management</h2>
+      <p>Since April 2022, the UK Government has applied a Plastic Packaging Tax to UK producers of plastic packaging, importers of plastic packaging, business customers of producers and importers of plastic packaging, and consumers who buy goods in plastic packaging in the UK. There is one exemption, for producers and importers of small amounts of plastic packaging, to avoid administrative burdens out of proportion to the tax liability.</p>
+      <p>The tax applies to plastic packaging produced in, or imported into, the UK that does not <strong>contain at least 30% recycled plastic</strong>. Plastic packaging is packaging that is predominantly plastic by weight. Imported plastic packaging is liable to the tax whether it is unfilled or filled.</p>
+      <p>The tax is intended to give businesses a clear economic incentive to use recycled material in plastic packaging, creating greater demand for the material and in turn stimulating more recycling and collection of plastic waste, diverting it away from landfill or incineration.</p>
+      <p><b>Need to understand what this means for your business?</b> Talk to Ecoveritas to calculate your liability, or see our <a class="x" href="https://www.ecoveritas.com/compliance/plastic-packaging-tax">Plastic Packaging Tax</a> page.</p>
+    </div>
+    <div class="stack">
+      <p>Discover our range of services to help you minimise your future liability:</p>
+      <div class="ppt-tools">
+        <article class="card">
+          <span class="ic" aria-hidden="true"><svg class="icon"><use href="#c-calc"/></svg></span>
+          <h3>Plastic Tax Calculator</h3>
+          <p>A free, easy-to-use online tool for brands, retailers and their packaging supply partners. Enter the amount of plastic packaging manufactured, imported and exported to get an estimate of direct costs, and calculate the potential annual tax savings from increasing the recycled content in your plastic packaging.</p>
+          <a class="arrow" href="#evx-contact" data-enquiry="Please send us the Plastic Tax Calculator.">Request the Plastic Tax Calculator</a>
+        </article>
+        <article class="card">
+          <span class="ic" aria-hidden="true"><svg class="icon"><use href="#c-tax"/></svg></span>
+          <h3>UK Plastic Packaging Tax data collection vehicle</h3>
+          <p>Our in-depth data collection vehicle helps businesses affected by the Plastic Packaging Tax get started collating the data they need, in a user-friendly, easy-to-read way, while identifying gaps. Once you have all the data you need, you can begin calculating your tax liability.</p>
+          <a class="arrow" href="#evx-contact" data-enquiry="Please send us the free Plastic Packaging Tax data collection vehicle.">Request the free data collection vehicle</a>
+        </article>
       </div>
-      <p class="legend" aria-hidden="true"><span><i class="y" style="background:var(--teal)"></i>Obligation</span><span><i style="background:var(--yellow)"></i>Partial or regional</span><span><i style="background:var(--line)"></i>None yet</span></p>
-      <p class="note">Concept placeholder with illustrative rows, not real data. The review ranks this as the third most valuable tool on the site: it targets the core multi-market visitor.</p>
     </div>
   </div>
 </section>
 
-<section class="sec" aria-labelledby="c-gl-svc-h">
-  <div class="head split">
-    <h2 id="c-gl-svc-h">Global EPR services</h2>
-    <p class="lead">Our compliance consultants help your business save time and money, and run a stronger compliance programme.</p>
-  </div>
-  <div class="grid" style="--min:280px">
-    <article class="card">
-      <span class="ic" aria-hidden="true"><svg class="icon"><use href="#c-data"/></svg></span>
-      <h3>Global EPR research and data management</h3>
-      <p>Robust, reliable reporting that minimises errors and administration costs.</p>
-      <ul class="ticks" style="font-size:15px">
-        <li>Accurate, tailored packaging EPR calculations</li>
-        <li>Registration with each overseeing authority</li>
-        <li>Annual, quarterly or monthly submissions to each scheme</li>
-        <li>Legislation research for importers and exporters</li>
-      </ul>
-      <a class="arrow" style="margin-top:auto" href="https://www.ecoveritas.com/services/data-collection-calculation-reporting">Data Collection, Calculation &amp; Reporting</a>
-    </article>
-    <article class="card">
-      <span class="ic" aria-hidden="true"><svg class="icon"><use href="#c-hand"/></svg></span>
-      <h3>Voluntary commitment reporting</h3>
-      <p>Where formal EPR is still emerging, or you want to strengthen your sustainability credentials, we handle the data and submissions for voluntary schemes.</p>
-      <ul class="chips"><li>UK Plastic Pact</li><li>Ellen MacArthur Foundation</li><li>Greenpeace survey</li><li>APCO PREP reports</li></ul>
-      <a class="arrow" style="margin-top:auto" href="#evx-contact" data-enquiry="We'd like help reporting to a voluntary scheme: ">Talk to us about voluntary schemes</a>
-    </article>
-    <article class="card">
-      <span class="ic" aria-hidden="true"><svg class="icon"><use href="#c-tax"/></svg></span>
-      <h3>Plastic Packaging Tax data</h3>
-      <p>Liability calculations and the data behind your returns, for UK manufacturers and importers of plastic packaging.</p>
-      <a class="arrow" style="margin-top:auto" href="https://www.ecoveritas.com/compliance/plastic-packaging-tax">Plastic Packaging Tax</a>
-    </article>
-  </div>
-</section>
-
 </div>
-
-<script>
-/* Enquiry prefill: links with data-enquiry="…" jump to #evx-contact (normal anchor behaviour) and pre-fill the
-   enquiry box with that message. Never overwrites text the visitor typed. Without JS the links still jump.
-   The form is looked up on click because the contact block is rendered after this script. */
-(function () {
-  var lastAuto = '';
-  function enquiryBox() {
-    var target = document.getElementById('evx-contact');
-    var section = target && target.closest('section');
-    return section && section.querySelector('form textarea');
-  }
-  document.addEventListener('click', function (e) {
-    var link = e.target.closest && e.target.closest('a[data-enquiry]');
-    var box = link && enquiryBox();
-    if (!box) return;
-    if (box.value.trim() === '' || box.value === lastAuto) {
-      box.value = lastAuto = link.getAttribute('data-enquiry');
-      box.dispatchEvent(new Event('input', { bubbles: true }));
-    }
-    // let the anchor scroll first, then put the cursor at the end of the message
-    setTimeout(function () { try { box.focus({ preventScroll: true }); box.setSelectionRange(box.value.length, box.value.length); } catch (err) {} }, 400);
-  });
-})();
-</script>

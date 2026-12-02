@@ -2,13 +2,13 @@
   "name": "Global EPR",
   "live": "https://www.ecoveritas.com/compliance/global-extended-producer-responsibility-epr",
   "canonical": "https://www.ecoveritas.com/compliance/global-extended-producer-responsibility-epr",
-  "heroTitle": "Global Extended Producer Responsibility (EPR)",
-  "heroIntro": "<p>Selling into more than one market means a different set of EPR rules in every country. Ecoveritas assesses your obligations country by country, then runs registration, reporting and scheme fees across 80+ countries, all from one team.</p>",
+  "heroTitle": "Understanding Global Extended Producer Responsibility (EPR)",
+  "heroIntro": "<p>EPR legislation is evolving rapidly worldwide, but Ecoveritas has you covered. Our expertise spans international regulations, so your business meets its obligations in every jurisdiction: we take on the whole obligation, registering, reporting and paying fees for every waste stream in every country you sell into, whatever the scale of your operations.</p>",
   "heroImage": 3269,
   "buttons": [
     [
-      "#c-gl-matrix",
-      "Get your EPR matrix"
+      "#c-gl-whole",
+      "See what we take on"
     ],
     [
       "#evx-contact",

@@ -48,7 +48,39 @@
   },
   "global-epr": {
     "name": "Global EPR",
-    "live": "https://www.ecoveritas.com/compliance/global-extended-producer-responsibility-epr"
+    "live": "https://www.ecoveritas.com/compliance/global-extended-producer-responsibility-epr",
+    "brandLayers": "brand-layers.html",
+    "heroAlt": "Aerial view of a container terminal, with a reach stacker moving a shipping container",
+    "pnav": [
+      [
+        "#c-gl-why-h",
+        "Why us"
+      ],
+      [
+        "#c-gl-whole",
+        "What we take on"
+      ],
+      [
+        "#c-gl-regions-h",
+        "Regions"
+      ],
+      [
+        "#c-gl-countries",
+        "Countries"
+      ],
+      [
+        "#c-gl-matrix",
+        "EPR matrix"
+      ],
+      [
+        "#c-gl-services",
+        "Services"
+      ],
+      [
+        "#evx-contact",
+        "Contact"
+      ]
+    ]
   },
   "veolia": {
     "name": "Veolia x Ecoveritas",

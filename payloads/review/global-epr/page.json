@@ -1,20 +1,52 @@
 {
-  "name": "Global EPR",
-  "live": "https://www.ecoveritas.com/compliance/global-extended-producer-responsibility-epr",
-  "eyebrow": "",
-  "heroTitle": "Global Extended Producer Responsibility (EPR)",
-  "heroIntro": "<p>Selling into more than one market means a different set of EPR rules in every country. Ecoveritas assesses your obligations country by country, then runs registration, reporting and scheme fees across 80+ countries, all from one team.</p>",
-  "buttons": [
-    [
-      "#c-gl-matrix",
-      "Get your EPR matrix"
-    ],
-    [
-      "#evx-contact",
-      "Talk to our global team"
-    ]
+ "name": "Global EPR",
+ "live": "https://www.ecoveritas.com/compliance/global-extended-producer-responsibility-epr",
+ "eyebrow": "",
+ "heroTitle": "Understanding Global Extended Producer Responsibility (EPR)",
+ "heroIntro": "<p>EPR legislation is evolving rapidly worldwide, but Ecoveritas has you covered. Our expertise spans international regulations, so your business meets its obligations in every jurisdiction: we take on the whole obligation, registering, reporting and paying fees for every waste stream in every country you sell into, whatever the scale of your operations.</p>",
+ "buttons": [
+  [
+   "#c-gl-whole",
+   "See what we take on"
   ],
-  "heroImageUrl": "https://www.ecoveritas.com/assets/general/_632x520_crop_center-center_80_none/3269/Global-EPR-Hero.webp",
-  "ctaTitle": "Let Ecoveritas take the strain",
-  "ctaText": "Tell us the countries you sell into. We'll show you what applies in each, and how one team can run it all."
+  [
+   "#evx-contact",
+   "Talk to our global team"
+  ]
+ ],
+ "heroImageUrl": "https://www.ecoveritas.com/assets/general/_632x520_crop_center-center_80_none/3269/Global-EPR-Hero.webp",
+ "ctaTitle": "Let Ecoveritas take the strain",
+ "ctaText": "Tell us the countries you sell into. We'll show you what applies in each, and how one team can run it all.",
+ "brandLayers": "brand-layers.html",
+ "heroAlt": "Aerial view of a container terminal, with a reach stacker moving a shipping container",
+ "pnav": [
+  [
+   "#c-gl-why-h",
+   "Why us"
+  ],
+  [
+   "#c-gl-whole",
+   "What we take on"
+  ],
+  [
+   "#c-gl-regions-h",
+   "Regions"
+  ],
+  [
+   "#c-gl-countries",
+   "Countries"
+  ],
+  [
+   "#c-gl-matrix",
+   "EPR matrix"
+  ],
+  [
+   "#c-gl-services",
+   "Services"
+  ],
+  [
+   "#evx-contact",
+   "Contact"
+  ]
+ ]
 }

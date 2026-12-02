@@ -17,6 +17,8 @@ let body = fs.readFileSync(bodyFile, 'utf8').replace(/<script\b[\s\S]*?<\/script
 // Scripts are stripped, so drop the class a script adds at run time to hide content until it animates it in
 // (captured pages can carry it); otherwise those sections would stay invisible.
 body = body.replace(/(class="[^"]*?)\s*\bis-js\b/g, '$1');
+// Design-team brand layers: P.brandLayers names a file of <style> blocks next to page.json (styling only), added
+// with Montserrat, floating form labels and the on-page menu (P.pnav), so rebuilding a page keeps its brand alignment.
 // Videos from the website can't play inside the plan artifact, so a page can give a still frame (videoPoster, a file
 // next to its page.json) that becomes the video's poster image.
 if (P.videoPoster) {
@@ -83,27 +85,33 @@ body::before { content:""; position:fixed; inset:0 0 auto; height:env(safe-area-
 .rv-foot { background:var(--rv-white); border-top:1px solid var(--rv-line); color:#55656d; font-size:14px; }
 .rv-foot .rv-in { padding-block:28px; }
 a:focus-visible, button:focus-visible { outline:3px solid var(--rv-yellow); outline-offset:3px; }
-</style></head><body>
+</style>${P.brandLayers ? '<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">' : ''}</head><body>
 <div class="rv-bar" role="note"><div class="rv-in"><b>Review copy</b><span>${esc(P.name)} · built ${built} · not the live site; the form is switched off</span><span>Live page: ${esc(P.live || '')}</span></div></div>
 ${P.noHero ? '' : `<header class="rv-hero"><div class="rv-in">
   <div><span class="rv-eyebrow">${esc(P.eyebrow || '')}</span><h1>${esc(P.heroTitle)}</h1><div class="rv-intro">${P.heroIntro || ''}</div>${P.heroButtons === false || !buttons ? '' : `<div class="rv-btns">${buttons}</div>`}</div>
-  <div class="rv-img">${hero ? `<img src="${hero}" alt="">` : ''}${P.heroPlaceholder ? `<div class="rv-ph"><b>Hero image to be sourced</b><span>${esc(P.heroPlaceholder)}</span></div>` : ''}</div>
+  <div class="rv-img">${hero ? `<img src="${hero}" alt="${esc(P.heroAlt || '')}">` : ''}${P.heroPlaceholder ? `<div class="rv-ph"><b>Hero image to be sourced</b><span>${esc(P.heroPlaceholder)}</span></div>` : ''}</div>
 </div></header>`}
+${P.pnav ? `<nav class="pnav" aria-label="On this page"><div class="rv-in">
+  <ul>${P.pnav.map(([h, l]) => `<li><a href="${esc(h)}">${esc(l)}</a></li>`).join('')}</ul>
+</div></nav>` : ''}
 <main class="rv-main"><div class="rv-in">
 ${body}
 </div></main>
 <section class="rv-contact" aria-labelledby="evx-contact"><div class="rv-in">
   <div><h2 id="evx-contact">${esc(P.ctaTitle)}</h2><p>${esc(P.ctaText)}</p></div>
   <form class="rv-form" aria-label="Enquiry form (switched off in the review copy)">
-    <div class="rv-row"><input id="rv-email" placeholder="Email Address *" aria-label="Email address"><input id="rv-company" placeholder="Company" aria-label="Company"></div>
+${P.brandLayers ? `<div class="rv-row"><div class="fl"><input id="rv-email" placeholder=" "><label for="rv-email">Email Address *</label></div><div class="fl"><input id="rv-company" placeholder=" "><label for="rv-company">Company</label></div></div>
+    <div class="rv-row"><div class="fl"><input id="rv-first" placeholder=" "><label for="rv-first">First name</label></div><div class="fl"><input id="rv-last" placeholder=" "><label for="rv-last">Last name</label></div></div>
+    <div class="fl"><textarea id="rv-enquiry" placeholder=" "></textarea><label for="rv-enquiry">Give us a description of what we can help with!</label></div>` : `    <div class="rv-row"><input id="rv-email" placeholder="Email Address *" aria-label="Email address"><input id="rv-company" placeholder="Company" aria-label="Company"></div>
     <div class="rv-row"><input id="rv-first" placeholder="First name" aria-label="First name"><input id="rv-last" placeholder="Last name" aria-label="Last name"></div>
-    <textarea id="rv-enquiry" placeholder="Give us a description of what we can help with!" aria-label="Enquiry"></textarea>
+    <textarea id="rv-enquiry" placeholder="Give us a description of what we can help with!" aria-label="Enquiry"></textarea>`}
     <select id="rv-heard" aria-label="How did you first hear about us?"><option>How did you first hear about us?</option></select>
     <button type="submit" disabled>Submit your enquiry</button>
     <small>Review copy: this form doesn't send anything.</small>
   </form>
 </div></section>
 <footer class="rv-foot"><div class="rv-in">Review copy of the ${esc(P.name)} page, built from the CMS version. Leave comments on anything that needs changing.</div></footer>
+${P.brandLayers ? fs.readFileSync(`${dir}/${P.brandLayers}`, 'utf8').replace(/<script\b[\s\S]*?<\/script>/gi, '') : ''}
 </body></html>
 `;
 if (/x-craft-preview|[?&;]token=/.test(html)) throw new Error('a CMS preview token is in the review copy: refusing to write it');
