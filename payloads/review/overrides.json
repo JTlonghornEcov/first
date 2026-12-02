@@ -97,5 +97,11 @@
     "name": "Blog / resources hub",
     "live": "https://www.ecoveritas.com/insights",
     "heroPlaceholder": "Someone reading a report or guide at a desk."
+  },
+  "home": {
+    "name": "Homepage concept",
+    "live": "https://www.ecoveritas.com/",
+    "noHero": true,
+    "videoPoster": "hero-poster.jpg"
   }
 }

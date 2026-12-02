@@ -322,6 +322,8 @@ span.ev.meet{cursor:default}
   function blankDraft(){return {editing:null,combine:[],title:"",assignee:"",due:"",on:{pages:[],parts:[]},off:{pages:[],parts:[]}};}
   var ui = {tab:"week", wk:0, me:"", smFilter:"all", filter:"all", open:{}, who:"all", show:"open", pillar:"all", draft:blankDraft(), month:"", picking:false, picked:{}, confirm:""};
   var mode = "pending", db = null, inflight = 0, lastErr = "", deferred = false, confirmTimer = null;
+  // canWrite: false when this viewer's sharing level can't change the plan (Viewer or Commenter). comApi: the claude.ai comment composer.
+  var canWrite = null, comApi = null;
 
   try{
     var v = JSON.parse(sessionStorage.getItem('wpp-ui')||"null");
@@ -415,7 +417,7 @@ span.ev.meet{cursor:default}
 
   /* ---------- saving: one document per write, one write at a time per document ---------- */
   var chains = {}, fieldTimers = {};
-  function ro(){return mode!=="live";}
+  function ro(){return mode!=="live" || canWrite===false;}
   function write(path, fn){
     if(!db || ro()) return;
     inflight++; setSave("saving");
@@ -472,6 +474,7 @@ span.ev.meet{cursor:default}
     h += '<div class="tabs" role="tablist">';
     [["week","This week ("+wl.length+")"],["pages","All pages ("+pages.length+")"],["calendar","Calendar"],["sitemap","Site map"]].forEach(function(t){ h += '<button role="tab" data-tab="'+t[0]+'" aria-selected="'+(ui.tab===t[0])+'">'+t[1]+'</button>'; });
     h += '</div></div></header><main class="wrap">';
+    if(canWrite===false && mode!=="offline") h += '<p class="notice"><b>You can view this plan but your access doesn’t let you record checks or notes.</b> '+(comApi?'You can still leave feedback: use the <i>Comment</i> button on a page’s check. ':'')+'To record checks here, ask the plan’s owner to change your access to <b>Contributor</b> in the Share menu.</p>';
     if(mode==="offline") h += '<p class="notice">This plan’s pages are stored with the artifact. Open it in Claude, signed in, to see and edit them.</p>';
     else if(mode==="pending" && !(loaded.pages && loaded.tasks)) h += '<p class="notice">Loading the plan…</p>';
     h += ui.tab==="week" ? renderWeek() : ui.tab==="pages" ? renderPages() : ui.tab==="sitemap" ? renderSitemap() : renderCalendar();
@@ -757,8 +760,8 @@ span.ev.meet{cursor:default}
 
   function laneBox(p,L){
     var st=laneState(p,L.k), mine=ui.me===L.who, r0=ro();
-    var h='<section class="lane l-'+st+(mine?' mine':'')+'" aria-label="'+esc(L.title+' check for '+p.name)+'">';
-    h+='<div class="lane-h">'+av(L.who)+'<b>'+esc(L.title)+'</b><span>'+esc(L.who)+(mine?' (you)':'')+'</span></div>';
+    var h='<section class="lane l-'+st+(mine?' mine':'')+'" id="lane-'+esc(p.id)+'-'+L.k+'" data-comment-target aria-label="'+esc(L.title+' check for '+p.name)+'">';
+    h+='<div class="lane-h">'+av(L.who)+'<b>'+esc(L.title)+'</b><span>'+esc(L.who)+(mine?' (you)':'')+'</span>'+(comApi?'<button class="link" style="margin-left:auto" data-act="comment">Comment</button>':'')+'</div>';
     h+='<p class="ask">'+esc(L.ask)+'</p>';
     if(L.k==="look"){ var br=photoBrief(p); if(br) h+='<p class="brief"><b>Photos:</b> '+esc(br)+'</p>'; }
     h+='<div class="states" role="group" aria-label="'+esc(L.title)+' result">';
@@ -911,6 +914,7 @@ span.ev.meet{cursor:default}
     if(t.dataset.dpart){ togglePick(d,"parts",t.dataset.dpart,s.parts.indexOf(t.dataset.dpart)>=0); syncComposer(); keepUi(); return; }
     if(t.dataset.dpage){ togglePick(d,"pages",t.dataset.dpage,s.pages.indexOf(t.dataset.dpage)>=0); syncComposer(); keepUi(); return; }
     var act = t.dataset.act;
+    if(act==="comment"){ var lane=t.closest('.lane'); if(comApi && lane) comApi.openComposer({element:lane}).catch(function(){}); return; }
     if(act==="all-parts"){ var allOn=s.parts.length===3; PART_KEYS.forEach(function(k){ var on=s.parts.indexOf(k)>=0; if(allOn||!on) togglePick(d,"parts",k,on); }); syncComposer(); keepUi(); return; }
     if(act==="sec-all"){
       var ids = state.pages.filter(function(p){return (p.section||"Other")===t.dataset.sec;}).map(function(p){return p.id;});
@@ -1030,7 +1034,7 @@ span.ev.meet{cursor:default}
   function setSave(s){
     var el = document.getElementById('save'); if(!el) return;
     var label;
-    if(mode==="readonly"){ s="readonly"; label="View only: you can’t edit this plan"; }
+    if(mode==="readonly" || canWrite===false){ s="readonly"; label="View only: ask for Contributor access to record checks"; }
     else if(mode==="offline"){ s="readonly"; label="Not connected"; }
     else if(mode==="pending"){ s="local"; label="Connecting…"; }
     else if(s==="saving" || inflight) { s="saving"; label="Saving…"; }
@@ -1072,7 +1076,7 @@ span.ev.meet{cursor:default}
     var mine=rvEl;
     fetch(href).then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); }).then(function(html){
       if(rvEl!==mine) return;
-      html=html.replace(/<script[\s\S]*?<\/script>/gi,"").replace(/<head([^>]*)>/i,'<head$1><base target="_blank">');
+      html=html.replace(/<script[\s\S]*?<\/script>/gi,"").replace(/<head([^>]*)>/i,'<head$1><base href="about:srcdoc" target="_blank">').replace(/<a\s([^>]*?)href="#/gi,'<a $1target="_self" href="#');
       var f=document.createElement("iframe"); f.title="Review copy of "+slug.replace(/-/g," ");
       f.setAttribute("sandbox","allow-popups allow-popups-to-escape-sandbox"); f.srcdoc=html;
       var m=rvEl.querySelector(".rv-msg"); m.replaceWith(f);
@@ -1092,6 +1096,8 @@ span.ev.meet{cursor:default}
     claudeApi.use("db").then(function(d){
       if(!d){ mode="offline"; render(); return; }
       db = d; subscribe("pages"); subscribe("tasks");
+      claudeApi.use("user").then(function(u){ return u ? u.can("data.write") : null; }).then(function(v){ if(v===false){ canWrite=false; liveRender(); } }, function(){});
+      claudeApi.use("comments").then(function(c){ if(c){ comApi=c; liveRender(); } }, function(){});
       db.collection("sitemap").onSnapshot(function(snap){
         var doc = snap.docs.filter(function(x){return x.id==="live";})[0];
         state.sitemap = doc ? doc.data() : null; liveRender();

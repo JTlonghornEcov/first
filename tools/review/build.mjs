@@ -14,6 +14,15 @@ const dir = fs.existsSync(`payloads/review/${slug}/page.json`) ? `payloads/revie
 const P = JSON.parse(fs.readFileSync(`${dir}/page.json`, 'utf8'));
 const bodyFile = fs.existsSync(`${dir}/live.html`) ? `${dir}/live.html` : `${dir}/page.html`;
 let body = fs.readFileSync(bodyFile, 'utf8').replace(/<script\b[\s\S]*?<\/script>/gi, '');
+// Scripts are stripped, so drop the class a script adds at run time to hide content until it animates it in
+// (captured pages can carry it); otherwise those sections would stay invisible.
+body = body.replace(/(class="[^"]*?)\s*\bis-js\b/g, '$1');
+// Videos from the website can't play inside the plan artifact, so a page can give a still frame (videoPoster, a file
+// next to its page.json) that becomes the video's poster image.
+if (P.videoPoster) {
+  const poster = 'data:image/jpeg;base64,' + fs.readFileSync(`${dir}/${P.videoPoster}`).toString('base64');
+  body = body.replace(/<video\b/g, `<video poster="${poster}"`);
+}
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 async function dataUri(url) {
@@ -76,10 +85,10 @@ body::before { content:""; position:fixed; inset:0 0 auto; height:env(safe-area-
 a:focus-visible, button:focus-visible { outline:3px solid var(--rv-yellow); outline-offset:3px; }
 </style></head><body>
 <div class="rv-bar" role="note"><div class="rv-in"><b>Review copy</b><span>${esc(P.name)} · built ${built} · not the live site; the form is switched off</span><span>Live page: ${esc(P.live || '')}</span></div></div>
-<header class="rv-hero"><div class="rv-in">
+${P.noHero ? '' : `<header class="rv-hero"><div class="rv-in">
   <div><span class="rv-eyebrow">${esc(P.eyebrow || '')}</span><h1>${esc(P.heroTitle)}</h1><div class="rv-intro">${P.heroIntro || ''}</div>${P.heroButtons === false || !buttons ? '' : `<div class="rv-btns">${buttons}</div>`}</div>
   <div class="rv-img">${hero ? `<img src="${hero}" alt="">` : ''}${P.heroPlaceholder ? `<div class="rv-ph"><b>Hero image to be sourced</b><span>${esc(P.heroPlaceholder)}</span></div>` : ''}</div>
-</div></header>
+</div></header>`}
 <main class="rv-main"><div class="rv-in">
 ${body}
 </div></main>

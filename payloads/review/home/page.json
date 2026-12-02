@@ -1,0 +1,14 @@
+{
+ "name": "Homepage concept",
+ "live": "https://www.ecoveritas.com/",
+ "eyebrow": "",
+ "heroTitle": "Comply with Confidence. Act with Insight.",
+ "heroIntro": "<p>Ecoveritas specialises in Extended Producer Responsibility (EPR), helping businesses stay compliant with evolving packaging requirements and avoid inflated fees. Our goal is to simplify regulations, support efficient data management, and ensure full compliance with packaging legislation.</p>",
+ "buttons": [],
+ "heroImageUrl": "",
+ "ctaTitle": "Ready to collaborate?",
+ "ctaText": "Let Ecoveritas take the strain. Contact us to discuss your needs.",
+ "heroButtons": false,
+ "noHero": true,
+ "videoPoster": "hero-poster.jpg"
+}
