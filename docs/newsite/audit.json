@@ -1,0 +1,2102 @@
+{
+ "africa-middle-east": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Wherever a market shifts next, we're already watching.",
+   "components": {
+    "stack": 2,
+    "two": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "proof": 1,
+    "hl": 1,
+    "sa": 1,
+    "big": 1,
+    "btns": 1,
+    "btn": 1
+   },
+   "words": 130
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Why businesses trust us across Africa & the Middle East",
+   "components": {
+    "card": 3,
+    "grey": 3,
+    "ic": 3,
+    "head": 1,
+    "grid": 1
+   },
+   "words": 55
+  },
+  {
+   "id": "c-af-markets",
+   "class": "sec",
+   "heading": "Select your market",
+   "components": {
+    "market": 4,
+    "top": 4,
+    "tag": 4,
+    "arrow": 4,
+    "head": 1,
+    "markets": 1,
+    "soon": 1,
+    "sub": 1,
+    "callout": 1,
+    "stack": 1,
+    "big": 1,
+    "btns": 1,
+    "btn": 1
+   },
+   "words": 244
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Questions we're often asked about Africa & the Middle East",
+   "components": {
+    "<details>": 2,
+    "head": 1,
+    "faq": 1
+   },
+   "words": 67
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "How we support you, end to end",
+   "components": {
+    "card": 2,
+    "num": 2,
+    "arrow": 2,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "grid": 1,
+    "regions": 1,
+    "muted": 1
+   },
+   "words": 65
+  }
+ ],
+ "americas": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "One team for a patchwork of state and provincial rules.",
+   "components": {
+    "stack": 2,
+    "two": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "proof": 1,
+    "hl": 1,
+    "callout": 1,
+    "big": 1,
+    "btns": 1,
+    "btn": 1
+   },
+   "words": 130
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Why businesses trust us across the Americas",
+   "components": {
+    "card": 3,
+    "grey": 3,
+    "ic": 3,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "grid": 1
+   },
+   "words": 80
+  },
+  {
+   "id": "c-am-markets",
+   "class": "sec",
+   "heading": "Markets we support across the Americas",
+   "components": {
+    "market": 3,
+    "top": 3,
+    "tag": 3,
+    "sub": 3,
+    "flagrow": 3,
+    "arrow": 3,
+    "head": 1,
+    "markets": 1,
+    "soon": 1,
+    "tool": 1,
+    "badge": 1,
+    "flow": 1,
+    "end": 1,
+    "note": 1
+   },
+   "words": 334
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Questions we're often asked about the Americas",
+   "components": {
+    "<details>": 2,
+    "head": 1,
+    "faq": 1
+   },
+   "words": 66
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "How we support you, end to end",
+   "components": {
+    "card": 2,
+    "num": 2,
+    "arrow": 2,
+    "muted": 2,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "grid": 1,
+    "reading": 1,
+    "regions": 1
+   },
+   "words": 80
+  }
+ ],
+ "asia-australia": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Established systems next to some of the newest.",
+   "components": {
+    "bar": 3,
+    "stack": 2,
+    "two": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "curve": 1,
+    "callout": 1,
+    "big": 1,
+    "btns": 1,
+    "btn": 1
+   },
+   "words": 130
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Why businesses trust us across Asia & Australia",
+   "components": {
+    "card": 3,
+    "grey": 3,
+    "ic": 3,
+    "head": 1,
+    "grid": 1
+   },
+   "words": 54
+  },
+  {
+   "id": "c-as-markets",
+   "class": "sec",
+   "heading": "Select your market",
+   "components": {
+    "market": 3,
+    "top": 3,
+    "tag": 3,
+    "arrow": 3,
+    "soon": 2,
+    "head": 1,
+    "markets": 1,
+    "callout": 1,
+    "stack": 1,
+    "big": 1,
+    "btns": 1,
+    "btn": 1
+   },
+   "words": 224
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Questions we're often asked about Asia & Australia",
+   "components": {
+    "<details>": 2,
+    "head": 1,
+    "faq": 1
+   },
+   "words": 68
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "How we support you, end to end",
+   "components": {
+    "card": 2,
+    "num": 2,
+    "arrow": 2,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "grid": 1,
+    "regions": 1,
+    "muted": 1
+   },
+   "words": 65
+  }
+ ],
+ "data-analytics": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "The answers are in your data. Getting them out is the hard part.",
+   "components": {
+    "two": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "dark": 1,
+    "ticks": 1
+   },
+   "words": 75
+  },
+  {
+   "id": "c-da-demo",
+   "class": "sec",
+   "heading": "See what insight looks like",
+   "components": {
+    "note": 4,
+    "<input>": 3,
+    "view": 3,
+    "bars": 3,
+    "dn": 2,
+    "tag": 2,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "demo": 1,
+    "tabs": 1,
+    "v1": 1,
+    "v2": 1,
+    "div": 1,
+    "v3": 1,
+    "foot": 1,
+    "btn": 1
+   },
+   "words": 197
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "What you'll receive",
+   "components": {
+    "two": 1,
+    "top": 1,
+    "stack": 1,
+    "ticks": 1,
+    "ph": 1,
+    "tall": 1
+   },
+   "words": 78
+  },
+  {
+   "id": "",
+   "class": "sec panel",
+   "heading": "How it works",
+   "components": {
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "steps": 1
+   },
+   "words": 64
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Then turn insight into savings.",
+   "components": {
+    "two": 1,
+    "even": 1,
+    "ph": 1,
+    "next": 1,
+    "stack": 1,
+    "btns": 1,
+    "btn": 1,
+    "muted": 1
+   },
+   "words": 64
+  }
+ ],
+ "data-collection": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "The hard part isn't the rules. It's the data.",
+   "components": {
+    "two": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "dark": 1,
+    "big": 1
+   },
+   "words": 70
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Three stages, one team",
+   "components": {
+    "stage": 3,
+    "ticks": 3,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "ph": 1,
+    "wide": 1,
+    "photo": 1,
+    "<img>": 1,
+    "grid": 1,
+    "proof": 1,
+    "hl": 1
+   },
+   "words": 176
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Then put your compliance data to work.",
+   "components": {
+    "next": 1,
+    "stack": 1,
+    "btns": 1,
+    "btn": 1,
+    "muted": 1
+   },
+   "words": 46
+  }
+ ],
+ "epr-fee-audit": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "",
+   "components": {
+    "proof": 1,
+    "hl": 1
+   },
+   "words": 44
+  },
+  {
+   "id": "c-fa-est",
+   "class": "sec",
+   "heading": "Are you likely to be overpaying?",
+   "components": {
+    "<input>": 8,
+    "big": 5,
+    "btn": 4,
+    "opts": 3,
+    "risk": 3,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "chk": 1,
+    "q1": 1,
+    "q2": 1,
+    "q3": 1,
+    "res": 1,
+    "r0": 1,
+    "r-small": 1,
+    "r-high": 1,
+    "r-med": 1,
+    "r-low": 1,
+    "r-ded": 1
+   },
+   "words": 264
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Where producers usually overpay",
+   "components": {
+    "two": 1,
+    "top": 1,
+    "stack": 1,
+    "lead": 1,
+    "over": 1,
+    "ph": 1,
+    "tall": 1,
+    "photo": 1,
+    "<img>": 1
+   },
+   "words": 82
+  },
+  {
+   "id": "",
+   "class": "sec panel",
+   "heading": "What the audit includes",
+   "components": {
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "steps": 1,
+    "stack": 1,
+    "formula": 1,
+    "end": 1,
+    "muted": 1
+   },
+   "words": 125
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "No PRN book. No waste contracts. No compliance scheme.",
+   "components": {
+    "two": 1,
+    "ph": 1,
+    "dark": 1
+   },
+   "words": 58
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Is it right for you?",
+   "components": {
+    "card": 3,
+    "head": 1,
+    "grid": 1
+   },
+   "words": 94
+  }
+ ],
+ "eu-ppwr": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Harmonised rules for packaging placed on the EU market.",
+   "components": {
+    "head": 1,
+    "split": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "regs6": 1
+   },
+   "words": 47
+  },
+  {
+   "id": "c-pp-who",
+   "class": "sec",
+   "heading": "Who does it apply to?",
+   "components": {
+    "ic": 4,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "roles": 1,
+    "tool": 1,
+    "badge": 1,
+    "flow": 1,
+    "end": 1,
+    "note": 1
+   },
+   "words": 97
+  },
+  {
+   "id": "",
+   "class": "sec panel",
+   "heading": "Key milestones",
+   "components": {
+    "ticks": 2,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "tl": 1,
+    "now": 1,
+    "badge-now": 1,
+    "plan": 1,
+    "now2": 1,
+    "later": 1
+   },
+   "words": 150
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Two regimes, one programme",
+   "components": {
+    "two": 1,
+    "top": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "tw": 1,
+    "<table>": 1
+   },
+   "words": 110
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Start with a PPWR assessment.",
+   "components": {
+    "btn": 2,
+    "next": 1,
+    "stack": 1,
+    "btns": 1,
+    "ghost": 1
+   },
+   "words": 67
+  }
+ ],
+ "europe": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "National schemes in every market. PPWR on top.",
+   "components": {
+    "layer": 2,
+    "ic": 2,
+    "two": 1,
+    "top": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "now": 1,
+    "layers": 1,
+    "l2": 1,
+    "l1": 1,
+    "flags": 1
+   },
+   "words": 118
+  },
+  {
+   "id": "evx-map",
+   "class": "evx-map-sec",
+   "heading": "EPR across the European Union",
+   "components": {
+    "evx-row": 81,
+    "evx-dt": 81,
+    "evx-dd": 81,
+    "evx-p": 55,
+    "evx-h3": 28,
+    "evx-country": 27,
+    "evx-label": 27,
+    "evx-muted": 27,
+    "evx-card": 27,
+    "evx-card-top": 27,
+    "evx-status": 27,
+    "evx-close": 27,
+    "evx-sr": 27,
+    "evx-dl": 27,
+    "evx-link": 27,
+    "evx-item": 27,
+    "evx-head": 1,
+    "evx-eyebrow": 1,
+    "evx-h2": 1,
+    "evx-lead": 1,
+    "evx-map-grid": 1,
+    "evx-figure": 1,
+    "<figure>": 1,
+    "evx-legend": 1,
+    "evx-panel": 1,
+    "evx-intro": 1,
+    "evx-list": 1,
+    "evx-country-list": 1
+   },
+   "words": 1891
+  },
+  {
+   "id": "c-eu-ppwr",
+   "class": "sec panel",
+   "heading": "The biggest shift in EU packaging law in a generation.",
+   "components": {
+    "ppwr": 1,
+    "dark": 1,
+    "btns": 1,
+    "btn": 1
+   },
+   "words": 147
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "How Ecoveritas supports businesses across Europe",
+   "components": {
+    "card": 3,
+    "ic": 3,
+    "arrow": 3,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "grid": 1
+   },
+   "words": 76
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Questions we're often asked about Europe",
+   "components": {
+    "<details>": 3,
+    "head": 1,
+    "faq": 1,
+    "regions": 1,
+    "muted": 1
+   },
+   "words": 90
+  }
+ ],
+ "global-epr": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Ecoveritas makes the complex, simple",
+   "components": {
+    "two": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "proof": 1,
+    "hl": 1
+   },
+   "words": 109
+  },
+  {
+   "id": "c-gl-whole",
+   "class": "sec",
+   "heading": "We take on the whole obligation, in every country you sell into.",
+   "components": {
+    "<input>": 14,
+    "lg": 4,
+    "sh": 4,
+    "head": 2,
+    "opts": 2,
+    "count": 2,
+    "split": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "scale": 1,
+    "steps": 1,
+    "chk": 1,
+    "gx": 1,
+    "gx-c": 1,
+    "gx-s": 1,
+    "res": 1,
+    "r0": 1,
+    "grid-wrap": 1,
+    "<table>": 1,
+    "r-uk": 1,
+    "uk-pk": 1,
+    "uk-ee": 1,
+    "uk-bt": 1,
+    "uk-tx": 1,
+    "r-ie": 1,
+    "ie-pk": 1,
+    "ie-ee": 1,
+    "ie-bt": 1,
+    "ie-tx": 1,
+    "r-fr": 1,
+    "fr-pk": 1,
+    "fr-ee": 1,
+    "fr-bt": 1,
+    "fr-tx": 1,
+    "r-de": 1,
+    "de-pk": 1,
+    "de-ee": 1,
+    "de-bt": 1,
+    "de-tx": 1,
+    "r-nl": 1,
+    "nl-pk": 1,
+    "nl-ee": 1,
+    "nl-bt": 1,
+    "nl-tx": 1,
+    "r-it": 1,
+    "it-pk": 1,
+    "it-ee": 1,
+    "it-bt": 1,
+    "it-tx": 1,
+    "r-es": 1,
+    "es-pk": 1,
+    "es-ee": 1,
+    "es-bt": 1,
+    "es-tx": 1,
+    "r-pl": 1,
+    "pl-pk": 1,
+    "pl-ee": 1,
+    "pl-bt": 1,
+    "pl-tx": 1,
+    "r-ca": 1,
+    "ca-pk": 1,
+    "ca-ee": 1,
+    "ca-bt": 1,
+    "ca-tx": 1,
+    "r-au": 1,
+    "au-pk": 1,
+    "au-ee": 1,
+    "au-bt": 1,
+    "au-tx": 1,
+    "empty": 1,
+    "n-ob": 1,
+    "n-st": 1,
+    "uk-note": 1,
+    "btn": 1,
+    "callout": 1
+   },
+   "words": 472
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Where do you sell?",
+   "components": {
+    "reg": 4,
+    "arrow": 4,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "regs": 1,
+    "r2": 1,
+    "r3": 1,
+    "r4": 1
+   },
+   "words": 99
+  },
+  {
+   "id": "c-gl-countries",
+   "class": "sec",
+   "heading": "Compliance services for EPR programmes around the world",
+   "components": {
+    "<details>": 7,
+    "tag": 7,
+    "stack": 2,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "countries": 1,
+    "two": 1,
+    "top": 1,
+    "chips": 1,
+    "btns": 1,
+    "btn": 1
+   },
+   "words": 1681
+  },
+  {
+   "id": "c-gl-matrix",
+   "class": "sec panel",
+   "heading": "See where you have liability, across 80+ countries",
+   "components": {
+    "matrix": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "dark": 1,
+    "big": 1,
+    "ticks": 1,
+    "btns": 1,
+    "btn": 1
+   },
+   "words": 129
+  },
+  {
+   "id": "c-gl-services",
+   "class": "sec",
+   "heading": "Ecoveritas offers a range of global EPR services",
+   "components": {
+    "<details>": 4,
+    "card": 2,
+    "ic": 2,
+    "ticks": 2,
+    "arrow": 2,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "svc": 1,
+    "stack": 1,
+    "vol": 1
+   },
+   "words": 437
+  },
+  {
+   "id": "c-gl-ppt",
+   "class": "sec",
+   "heading": "Plastic Packaging Tax data management",
+   "components": {
+    "stack": 2,
+    "card": 2,
+    "ic": 2,
+    "arrow": 2,
+    "two": 1,
+    "top": 1,
+    "eyebrow": 1,
+    "ppt-tools": 1
+   },
+   "words": 305
+  }
+ ],
+ "home": [
+  {
+   "id": "hx",
+   "class": "bleed hx in",
+   "heading": "",
+   "components": {
+    "rise": 5,
+    "no": 3,
+    "wrapx": 2,
+    "ln": 2,
+    "hx-bg": 1,
+    "<video>": 1,
+    "hx-shade": 1,
+    "hx-grid": 1,
+    "hx-in": 1,
+    "hx-head": 1,
+    "hx-kicker": 1,
+    "live": 1,
+    "hx-copy": 1,
+    "hx-sub": 1,
+    "hx-cta": 1,
+    "go": 1,
+    "talk": 1,
+    "hx-panel": 1,
+    "hx-ph": 1,
+    "hx-proof": 1,
+    "hx-pause": 1
+   },
+   "words": 146
+  },
+  {
+   "id": "pathways",
+   "class": "bleed sec",
+   "heading": "UK Compliance, powered by Veolia",
+   "components": {
+    "path": 2,
+    "rv": 2,
+    "num": 2,
+    "tag": 2,
+    "links": 2,
+    "btn": 2,
+    "ghost": 2,
+    "wrapx": 1,
+    "paths": 1,
+    "uk": 1,
+    "partner": 1,
+    "<img>": 1,
+    "gl": 1,
+    "regions": 1
+   },
+   "words": 97
+  },
+  {
+   "id": "",
+   "class": "pb-14 lg:pb-28 overflow-hidden",
+   "heading": "Trusted by industry leaders:",
+   "components": {
+    "<img>": 16,
+    "container": 1,
+    "mb-7": 1,
+    "font-bold": 1,
+    "logo-gallery": 1,
+    "flex": 1,
+    "items-center": 1,
+    "w-full": 1,
+    "gap-24": 1
+   },
+   "words": 4
+  },
+  {
+   "id": "",
+   "class": "bleed sec",
+   "heading": "Measured impact – our strength in numbers",
+   "components": {
+    "rv": 6,
+    "dots": 3,
+    "<img>": 2,
+    "wrapx": 1,
+    "impact": 1,
+    "intro": 1,
+    "eyebrow": 1,
+    "cta": 1,
+    "bento": 1
+   },
+   "words": 87
+  },
+  {
+   "id": "",
+   "class": "bleed sec",
+   "heading": "The Veolia alliance",
+   "components": {
+    "more": 3,
+    "rv": 2,
+    "eyebrow": 2,
+    "<img>": 2,
+    "case": 2,
+    "wrapx": 1,
+    "duo": 1,
+    "logo": 1,
+    "gains": 1,
+    "ph": 1,
+    "<blockquote>": 1,
+    "row": 1
+   },
+   "words": 114
+  },
+  {
+   "id": "",
+   "class": "bg-gray-200 py-18 lg:py-30",
+   "heading": "Why Ecoveritas?",
+   "components": {
+    "font-bold": 4,
+    "text-gray-900": 4,
+    "flex": 4,
+    "flex-col": 4,
+    "w-full": 4,
+    "<img>": 4,
+    "gap-2": 3,
+    "gap-5": 2,
+    "col-span-full": 2,
+    "container": 1,
+    "grid": 1,
+    "grid-cols-4": 1,
+    "mb-2": 1,
+    "wysiwyg": 1,
+    "mb-5": 1,
+    "h-full": 1,
+    "object-cover": 1,
+    "lazyload": 1
+   },
+   "words": 79
+  },
+  {
+   "id": "",
+   "class": "pt-18 pb-20 lg:pt-28 lg:pb-30 bg-gray-200",
+   "heading": "Trending topics",
+   "components": {
+    "flex": 12,
+    "flex-col": 12,
+    "font-bold": 9,
+    "relative": 8,
+    "inline-flex": 8,
+    "col-span-full": 6,
+    "text-gray-900": 5,
+    "bg-white": 4,
+    "h-full": 4,
+    "aspect-video": 4,
+    "object-cover": 4,
+    "lazyload": 4,
+    "<img>": 4,
+    "grow": 4,
+    "justify-between": 4,
+    "p-8": 4,
+    "text-black": 4,
+    "bg-green": 4,
+    "text-yellow": 4,
+    "py-1": 4,
+    "mb-9": 4,
+    "block": 4,
+    "mb-7": 4,
+    "gap-2": 4,
+    "mb-10": 4,
+    "cover-link": 4,
+    "items-center": 4,
+    "container": 1,
+    "grid": 1,
+    "grid-cols-4": 1,
+    "gap-4": 1,
+    "mb-4": 1,
+    "mb-6": 1
+   },
+   "words": 90
+  }
+ ],
+ "obligation-assessment": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Different rules in every market. One clear plan.",
+   "components": {
+    "two": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "dark": 1,
+    "ticks": 1
+   },
+   "words": 69
+  },
+  {
+   "id": "c-oa-how",
+   "class": "sec",
+   "heading": "How it works",
+   "components": {
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "steps": 1
+   },
+   "words": 101
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "What you'll receive",
+   "components": {
+    "card": 2,
+    "ticks": 2,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "grid": 1,
+    "ph": 1,
+    "photo": 1,
+    "<img>": 1,
+    "grey": 1,
+    "proof": 1,
+    "hl": 1
+   },
+   "words": 98
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Then collect the data that proves compliance.",
+   "components": {
+    "next": 1,
+    "stack": 1,
+    "btns": 1,
+    "btn": 1,
+    "muted": 1
+   },
+   "words": 45
+  }
+ ],
+ "packaging-optimisation": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Cost, shipping and fees, considered together.",
+   "components": {
+    "two": 1,
+    "stack": 1,
+    "lead": 1,
+    "dark": 1,
+    "big": 1
+   },
+   "words": 103
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "What optimisation can do for you",
+   "components": {
+    "card": 3,
+    "head": 1,
+    "ph": 1,
+    "wide": 1,
+    "photo": 1,
+    "<img>": 1,
+    "grid": 1,
+    "tool": 1,
+    "badge": 1,
+    "note": 1
+   },
+   "words": 73
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Common questions",
+   "components": {
+    "<details>": 3,
+    "head": 1,
+    "faq": 1
+   },
+   "words": 87
+  }
+ ],
+ "plastic-packaging-tax": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "UK manufacturers and importers of plastic packaging.",
+   "components": {
+    "two": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "dark": 1,
+    "big": 1
+   },
+   "words": 110
+  },
+  {
+   "id": "c-ppt-check",
+   "class": "sec",
+   "heading": "Are you liable? Two questions.",
+   "components": {
+    "<input>": 6,
+    "big": 5,
+    "btn": 4,
+    "opts": 2,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "chk": 1,
+    "q1": 1,
+    "q2": 1,
+    "res": 1,
+    "r0": 1,
+    "r-below": 1,
+    "r-unsure": 1,
+    "r-nil": 1,
+    "r-liable": 1
+   },
+   "words": 260
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "What we do for you",
+   "components": {
+    "card": 4,
+    "ic": 4,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "ph": 1,
+    "wide": 1,
+    "grid": 1,
+    "proof": 1,
+    "hl": 1
+   },
+   "words": 168
+  },
+  {
+   "id": "",
+   "class": "sec panel",
+   "heading": "The essentials",
+   "components": {
+    "ic": 3,
+    "head": 1,
+    "facts": 1,
+    "tool": 1,
+    "badge": 1,
+    "note": 1
+   },
+   "words": 111
+  }
+ ],
+ "ppwr-compliance-service": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "",
+   "components": {
+    "callout": 1,
+    "big": 1
+   },
+   "words": 49
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "What PPWR asks of you",
+   "components": {
+    "two": 1,
+    "top": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "ticks": 1,
+    "muted": 1,
+    "ph": 1,
+    "tall": 1
+   },
+   "words": 124
+  },
+  {
+   "id": "c-pp-how",
+   "class": "sec",
+   "heading": "Six steps, one programme",
+   "components": {
+    "rx": 6,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "six": 1,
+    "hl": 1
+   },
+   "words": 202
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Why Ecoveritas",
+   "components": {
+    "card": 3,
+    "head": 1,
+    "grid": 1,
+    "ph": 1
+   },
+   "words": 74
+  },
+  {
+   "id": "",
+   "class": "sec panel",
+   "heading": "You choose how much we run",
+   "components": {
+    "who": 3,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "tiers": 1,
+    "scrollx": 1,
+    "cmp": 1,
+    "<table>": 1,
+    "muted": 1
+   },
+   "words": 127
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Before you book",
+   "components": {
+    "<details>": 5,
+    "head": 1,
+    "faq": 1
+   },
+   "words": 171
+  }
+ ],
+ "ppwr-supplier-doc": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Every customer is asking you the same questions",
+   "components": {
+    "bar": 12,
+    "due": 4,
+    "hot": 2,
+    "split": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "centre": 1,
+    "pile": 1
+   },
+   "words": 126
+  },
+  {
+   "id": "pd-how",
+   "class": "sec",
+   "heading": "One submission. Every customer covered.",
+   "components": {
+    "step": 4,
+    "view": 2,
+    "<figure>": 2,
+    "cap": 2,
+    "wrap": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "flip": 1,
+    "switch": 1,
+    "views": 1,
+    "steps": 1,
+    "on": 1,
+    "<blockquote>": 1,
+    "player": 1,
+    "track": 1,
+    "sr": 1
+   },
+   "words": 227
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Why PPWR is different",
+   "components": {
+    "wrap": 2,
+    "tag": 2,
+    "big": 2,
+    "range": 2,
+    "est": 2,
+    "key": 2,
+    "eyebrow": 1,
+    "vs": 1,
+    "uk": 1,
+    "eu": 1,
+    "miss": 1,
+    "lead": 1
+   },
+   "words": 86
+  },
+  {
+   "id": "pd-levels",
+   "class": "sec",
+   "heading": "Two levels of assurance",
+   "components": {
+    "<input>": 4,
+    "btn": 3,
+    "level": 2,
+    "head": 2,
+    "price": 2,
+    "desc": 2,
+    "ul-h": 2,
+    "wrap": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "levels": 1,
+    "lab": 1,
+    "ghost": 1,
+    "checker": 1,
+    "checks": 1,
+    "verdict": 1
+   },
+   "words": 249
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Questions suppliers ask",
+   "components": {
+    "<details>": 6,
+    "wrap": 1,
+    "eyebrow": 1,
+    "faq": 1,
+    "review": 1
+   },
+   "words": 226
+  }
+ ],
+ "ram": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Large producers of household packaging, one component at a time.",
+   "components": {
+    "two": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "dark": 1,
+    "big": 1
+   },
+   "words": 102
+  },
+  {
+   "id": "c-ram-ratings",
+   "class": "sec",
+   "heading": "What does the output mean?",
+   "components": {
+    "dot": 3,
+    "fee": 3,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "rag": 1
+   },
+   "words": 71
+  },
+  {
+   "id": "c-ram-help",
+   "class": "sec",
+   "heading": "Know your ratings. Then move packs out of red.",
+   "components": {
+    "btn": 2,
+    "next": 1,
+    "stack": 1,
+    "btns": 1,
+    "ghost": 1,
+    "tool": 1,
+    "badge": 1,
+    "flow": 1,
+    "end": 1,
+    "note": 1
+   },
+   "words": 100
+  },
+  {
+   "id": "",
+   "class": "sec panel",
+   "heading": "What is involved in the RAM?",
+   "components": {
+    "ic": 5,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "pipe": 1,
+    "muted": 1
+   },
+   "words": 76
+  }
+ ],
+ "resources": [
+  {
+   "id": "c-rs-start",
+   "class": "sec",
+   "heading": "Start with your question",
+   "components": {
+    "ic": 6,
+    "arrow": 6,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "router": 1
+   },
+   "words": 76
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "US packaging EPR eco-modulation: three states, three very different approaches",
+   "components": {
+    "feat": 1,
+    "ph": 1,
+    "body": 1,
+    "btn": 1
+   },
+   "words": 59
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Browse by topic",
+   "components": {
+    "topic": 4,
+    "head": 1,
+    "topics": 1,
+    "muted": 1
+   },
+   "words": 97
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "See it in practice",
+   "components": {
+    "card": 2,
+    "ph": 2,
+    "arrow": 2,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "cases": 1
+   },
+   "words": 85
+  }
+ ],
+ "sectors": [
+  {
+   "id": "c-se-list",
+   "class": "sec",
+   "heading": "Find your sector",
+   "components": {
+    "arrow": 7,
+    "sector": 6,
+    "ph": 6,
+    "body": 6,
+    "lk": 6,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "sectors": 1,
+    "photo": 1,
+    "<img>": 1
+   },
+   "words": 258
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "",
+   "components": {
+    "callout": 1,
+    "big": 1,
+    "btn": 1
+   },
+   "words": 19
+  },
+  {
+   "id": "",
+   "class": "sec panel",
+   "heading": "Whatever your sector, the same three questions",
+   "components": {
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "steps": 1
+   },
+   "words": 55
+  }
+ ],
+ "services": [
+  {
+   "id": "c-sv-find",
+   "class": "sec",
+   "heading": "Where are you starting from?",
+   "components": {
+    "ic": 8,
+    "arrow": 8,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "router": 1
+   },
+   "words": 168
+  },
+  {
+   "id": "",
+   "class": "sec panel",
+   "heading": "How the services fit together",
+   "components": {
+    "arrow": 4,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "jrny": 1
+   },
+   "words": 75
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Independent, so our only job is getting your numbers right.",
+   "components": {
+    "two": 1,
+    "ph": 1,
+    "tall": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "proof": 1,
+    "hl": 1,
+    "muted": 1
+   },
+   "words": 82
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "",
+   "components": {
+    "callout": 1,
+    "big": 1,
+    "btn": 1
+   },
+   "words": 15
+  }
+ ],
+ "technology": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "One data journey. Three platforms.",
+   "components": {
+    "ic": 4,
+    "node": 3,
+    "to": 2,
+    "head": 1,
+    "split": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "journey": 1,
+    "src": 1,
+    "hub": 1,
+    "view": 1,
+    "side-lane": 1,
+    "arrow": 1
+   },
+   "words": 127
+  },
+  {
+   "id": "t-ecohub",
+   "class": "sec",
+   "heading": "Hand it over. We do the rest.",
+   "components": {
+    "stack": 2,
+    "prod": 1,
+    "badge2": 1,
+    "b-hub": 1,
+    "lead": 1,
+    "ticks": 1,
+    "arrow": 1,
+    "pipe2": 1,
+    "muted": 1
+   },
+   "words": 183
+  },
+  {
+   "id": "t-ecoview",
+   "class": "sec panel",
+   "heading": "See what your packaging is costing you, and what to change.",
+   "components": {
+    "row": 4,
+    "stack": 2,
+    "prod": 1,
+    "flip": 1,
+    "badge2": 1,
+    "b-view": 1,
+    "lead": 1,
+    "ticks": 1,
+    "btns": 1,
+    "btn": 1,
+    "arrow": 1,
+    "dash": 1,
+    "bar-top": 1,
+    "filters": 1,
+    "on": 1,
+    "kpis": 1,
+    "chart": 1,
+    "legend2": 1,
+    "lg": 1,
+    "la": 1,
+    "lr": 1,
+    "illus": 1
+   },
+   "words": 170
+  },
+  {
+   "id": "t-my",
+   "class": "sec",
+   "heading": "EPR in days, not months.",
+   "components": {
+    "stack": 2,
+    "prod": 1,
+    "badge2": 1,
+    "b-self": 1,
+    "lead": 1,
+    "btns": 1,
+    "btn": 1,
+    "arrow": 1,
+    "six": 1,
+    "feat": 1
+   },
+   "words": 114
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "What sits behind the platforms",
+   "components": {
+    "card": 4,
+    "grey": 4,
+    "ic": 4,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "grid": 1
+   },
+   "words": 79
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Which one is for you?",
+   "components": {
+    "ic": 3,
+    "arrow": 3,
+    "head": 1,
+    "router": 1
+   },
+   "words": 55
+  }
+ ],
+ "testimonials": [
+  {
+   "id": "case-studies",
+   "class": "sec",
+   "heading": "View our case studies",
+   "components": {
+    "case": 2,
+    "media": 2,
+    "body": 2,
+    "kicker": 2,
+    "facts": 2,
+    "read": 2,
+    "head": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "cases": 1,
+    "<img>": 1,
+    "ph": 1
+   },
+   "words": 119
+  },
+  {
+   "id": "testimonials",
+   "class": "sec",
+   "heading": "In our clients' words",
+   "components": {
+    "card": 13,
+    "card-top": 13,
+    "logo": 13,
+    "tag": 13,
+    "<blockquote>": 13,
+    "who": 13,
+    "<img>": 12,
+    "head": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "filters": 1,
+    "status": 1,
+    "wall": 1,
+    "tx": 1
+   },
+   "words": 819
+  }
+ ],
+ "uk-epr-v2": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Find the right starting point",
+   "components": {
+    "level": 3,
+    "bars": 3,
+    "go": 3,
+    "wrap": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "levels": 1
+   },
+   "words": 78
+  },
+  {
+   "id": "b",
+   "class": "sec",
+   "heading": "What is Extended Producer Responsibility?",
+   "components": {
+    "stage": 5,
+    "dot": 5,
+    "wrap": 4,
+    "op": 4,
+    "pay": 3,
+    "eyebrow": 1,
+    "lead": 1,
+    "cycle": 1,
+    "<figure>": 1,
+    "stages": 1,
+    "bracket": 1,
+    "eq": 1,
+    "minus": 1,
+    "res": 1,
+    "cap": 1,
+    "since": 1,
+    "deeper": 1
+   },
+   "words": 216
+  },
+  {
+   "id": "informed",
+   "class": "sec",
+   "heading": "Two questions decide whether EPR applies to you",
+   "components": {
+    "test": 2,
+    "big": 2,
+    "ctl": 2,
+    "<input>": 2,
+    "ticks": 2,
+    "size": 2,
+    "tag": 2,
+    "split": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "ph": 1,
+    "tests": 1,
+    "both": 1,
+    "checker": 1,
+    "verdict": 1,
+    "btn": 1,
+    "wrap": 1,
+    "sizes": 1,
+    "small": 1,
+    "large": 1,
+    "deeper": 1
+   },
+   "words": 354
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Your reporting year at a glance",
+   "components": {
+    "rl": 3,
+    "bar": 3,
+    "data": 3,
+    "due": 3,
+    "cal": 1,
+    "filters": 1,
+    "gantt": 1,
+    "y2": 1,
+    "l1": 1,
+    "dues": 1,
+    "deeper": 1
+   },
+   "words": 100
+  },
+  {
+   "id": "expert",
+   "class": "sec",
+   "heading": "Want to learn even more?",
+   "components": {
+    "paper": 1,
+    "eyebrow": 1,
+    "btn": 1,
+    "deeper": 1,
+    "ph": 1,
+    "photo": 1,
+    "<img>": 1
+   },
+   "words": 51
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Where we come in",
+   "components": {
+    "svc": 3,
+    "ph": 3,
+    "body": 3,
+    "step": 3,
+    "more": 3,
+    "wrap": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "tiers": 1,
+    "path": 1,
+    "photo": 1,
+    "<img>": 1,
+    "deeper": 1
+   },
+   "words": 133
+  },
+  {
+   "id": "",
+   "class": "bleed trust",
+   "heading": "Trusted by industry leaders:",
+   "components": {
+    "<img>": 16,
+    "wrapx": 1,
+    "logo-gallery": 1,
+    "flex": 1,
+    "items-center": 1,
+    "w-full": 1,
+    "gap-24": 1
+   },
+   "words": 4
+  }
+ ],
+ "uk-epr": [
+  {
+   "id": "c-uk-check",
+   "class": "sec",
+   "heading": "Two questions decide it.",
+   "components": {
+    "tag": 3,
+    "arrow": 3,
+    "rule": 2,
+    "head": 1,
+    "split": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "qs": 1,
+    "and": 1,
+    "verdict": 1,
+    "none": 1,
+    "small": 1,
+    "large": 1,
+    "tool": 1,
+    "badge": 1,
+    "flow": 1,
+    "end": 1,
+    "note": 1
+   },
+   "words": 230
+  },
+  {
+   "id": "",
+   "class": "paying",
+   "heading": "Most producers pay on more packaging than they owe.",
+   "components": {
+    "stack": 1,
+    "btns": 1,
+    "btn": 1,
+    "proof": 1
+   },
+   "words": 89
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "What is Extended Producer Responsibility?",
+   "components": {
+    "two": 1,
+    "stack": 1,
+    "eyebrow": 1,
+    "lead": 1,
+    "dark": 1,
+    "big": 1,
+    "btns": 1,
+    "btn": 1
+   },
+   "words": 115
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Where we come in",
+   "components": {
+    "card": 3,
+    "ic": 3,
+    "arrow": 3,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "grid": 1
+   },
+   "words": 85
+  },
+  {
+   "id": "c-uk-wp",
+   "class": "wp",
+   "heading": "Want to learn even more?",
+   "components": {
+    "cover": 1,
+    "stack": 1,
+    "ticks": 1,
+    "tool": 1,
+    "badge": 1,
+    "flow": 1,
+    "end": 1,
+    "note": 1,
+    "btns": 1,
+    "btn": 1
+   },
+   "words": 54
+  }
+ ],
+ "veolia": [
+  {
+   "id": "c-ve-offer",
+   "class": "offer",
+   "heading": "Check your PRN data. Free.",
+   "components": {
+    "stack": 1,
+    "why": 1,
+    "btns": 1,
+    "btn": 1
+   },
+   "words": 98
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "What a proper look at the data finds",
+   "components": {
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "proof": 1,
+    "hl": 1,
+    "muted": 1
+   },
+   "words": 76
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Most producers are leaving value on the table, and don't know it.",
+   "components": {
+    "head": 1,
+    "pd": 1,
+    "prob": 1,
+    "res": 1
+   },
+   "words": 79
+  },
+  {
+   "id": "c-ve-how",
+   "class": "sec",
+   "heading": "Two specialists working together. More insight. More confidence.",
+   "components": {
+    "side": 2,
+    "ic": 2,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "duo2": 1,
+    "plus": 1,
+    "indep": 1
+   },
+   "words": 128
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "What you gain",
+   "components": {
+    "card": 3,
+    "grey": 3,
+    "ic": 3,
+    "head": 1,
+    "split": 1,
+    "lead": 1,
+    "grid": 1,
+    "tool": 1,
+    "badge": 1,
+    "flow": 1,
+    "end": 1,
+    "note": 1
+   },
+   "words": 114
+  }
+ ],
+ "waste-management": [
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Dealt with properly, not just moved off site.",
+   "components": {
+    "two": 1,
+    "stack": 1,
+    "lead": 1,
+    "dark": 1,
+    "big": 1
+   },
+   "words": 89
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "What's included",
+   "components": {
+    "card": 3,
+    "head": 1,
+    "grid": 1,
+    "callout": 1,
+    "big": 1
+   },
+   "words": 69
+  },
+  {
+   "id": "",
+   "class": "sec",
+   "heading": "Common questions",
+   "components": {
+    "<details>": 3,
+    "head": 1,
+    "two": 1,
+    "top": 1,
+    "faq": 1,
+    "ph": 1,
+    "tall": 1
+   },
+   "words": 97
+  }
+ ]
+}
