@@ -1,0 +1,3 @@
+import sys
+s=open(sys.argv[1]).read()
+open(sys.argv[2],'w').write('<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet"><style>body{margin:0;font-family:"Space Grotesk",sans-serif;font-size:16px;line-height:1.6}header.fake{height:90px;background:#fff;border-bottom:1px solid #ddd}</style></head><body><header class="fake"></header><main>'+s+'</main><footer style="height:200px;background:#2f444e"></footer></body></html>')
