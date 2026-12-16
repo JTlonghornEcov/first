@@ -1,0 +1,17 @@
+{
+  "entryId": 1,
+  "draftName": "Homepage rebuild (new design, custom HTML)",
+  "html": "payloads/craft-cloud/home/snippet.html",
+  "fields": {},
+  "after": [
+    {
+      "type": "enquiryForm",
+      "fields": {
+        "heading": "Ready to collaborate?",
+        "body": "Let Ecoveritas take the strain. Contact us to discuss your needs.",
+        "background": "dark"
+      }
+    }
+  ],
+  "draftId": 1
+}
